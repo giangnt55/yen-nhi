@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luyện nói tiếng Anh lớp 4 · Vườn Yến Nhi</title>
+  <link rel="stylesheet" href="english.css">
+  <script src="english-data.js" defer></script>
+  <script src="english.js" defer></script>
+</head>
+<body>
+ <main>
+  <a class="back" href="index.html">← Về khu vườn học tập</a>
+  <header class="hero">
+   <div><span class="eyebrow">LỚP 4 · HỌC KÌ I · GLOBAL SUCCESS</span><h1>Mỗi ngày một chút,<br>tự tin nói tiếng Anh!</h1><p>Yến Nhi ơi, cùng Mèo Béo nghe mẫu, hiểu nghĩa rồi nói thật to nhé!</p><span class="badge">🌱 10 chủ đề trong khu vườn</span></div>
+   <img src="assets/mascot/meobeo-wave.png" alt="Mèo Béo vẫy tay chào Yến Nhi" width="220" height="240">
+  </header>
+  <div class="layout">
+   <aside class="panel"><h2>Hành trình của con</h2><p id="progress-text"></p><progress id="progress" max="10" value="0" aria-label="Số chủ đề đã luyện"></progress><nav id="units" aria-label="Chọn chủ đề"></nav></aside>
+   <section class="panel lesson" aria-labelledby="lesson-title">
+    <div class="lesson-heading"><div><span class="eyebrow" id="unit-number"></span><h2 id="lesson-title"></h2><p id="lesson-vi"></p></div><img id="lesson-mascot" src="assets/mascot/meobeo-point.png" alt="Mèo Béo đồng hành" width="90" height="100"></div>
+    <div class="instructions">① Bấm <strong>Nghe mẫu</strong> &nbsp; ② Bấm <strong>Gợi ý</strong> nếu chưa hiểu &nbsp; ③ Nói lại và thay bằng thông tin của con.</div>
+    <div class="audio-settings"><label>Giọng đọc <select id="voice" aria-label="Giọng đọc tiếng Anh"></select></label><label>Tốc độ <select id="speed"><option value="0.75">Chậm rãi</option><option value="0.6">Thật chậm</option><option value="1">Bình thường</option></select></label><button id="stop" type="button">■ Dừng đọc</button></div>
+    <p id="audio-status" role="status" aria-live="polite"></p>
+    <div class="tabs" role="group" aria-label="Nội dung bài học"><button id="sentences-tab" aria-pressed="true">💬 Mẫu câu luyện nói</button><button id="words-tab" aria-pressed="false">📖 Từ vựng</button></div>
+    <p id="practice-note">Các câu trả lời là ví dụ. Con hãy chọn cách trả lời phù hợp với mình nhé.</p>
+    <div id="lesson-content"></div>
+    <div class="completion"><label><input id="complete" type="checkbox"> 🌟 Con đã luyện nói chủ đề này</label><p>Con tự đánh dấu sau khi luyện nhé. Tiến độ được lưu trên trình duyệt này.</p><p id="save-status" role="status"></p></div>
+    <div class="navigation"><button id="previous">← Chủ đề trước</button><button id="next">Chủ đề tiếp →</button></div>
+   </section>
+  </div>
+  <footer>Mỗi lần con cất lời là một bước tiến! 💛 Chú Ba dành tặng Yến Nhi.</footer>
+  <noscript>Hãy bật JavaScript trong trình duyệt để mở bài học và nghe mẫu.</noscript>
+ </main>
+</body>
+</html>
