@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đề ôn tiếng Anh lớp 4 HKI · Vườn Yến Nhi</title>
+  <link rel="stylesheet" href="english.css">
+  <link rel="stylesheet" href="english-exam.css">
+  <script src="english-exam-data.js" defer></script>
+  <script src="english-exam-supplements.js" defer></script>
+  <script src="english-exam-core.js" defer></script>
+  <script src="english-exam.js" defer></script>
+</head>
+<body>
+<main>
+  <div class="top-links"><a class="back" href="index.html">← Về khu vườn</a><a class="back" href="tieng_anh_4.html">🔊 Ôn từ vựng và luyện nói</a></div>
+  <header class="hero">
+    <div><span class="eyebrow">TIẾNG ANH 4 · GLOBAL SUCCESS · HỌC KÌ I</span><h1>Thử sức cùng Mèo Béo!</h1><p>Con đã sẵn sàng dùng những từ và mẫu câu vừa học chưa? Cùng làm bài, rồi khám phá điều mình cần luyện thêm nhé.</p><span class="badge" id="library-badge">12 đề · 2 đề tổng hợp + 10 đề theo Unit</span></div>
+    <img src="assets/mascot/meobeo-wave.png" alt="Mèo Béo cổ vũ Yến Nhi làm bài" width="220" height="240">
+  </header>
+  <section class="panel settings" aria-label="Chọn đề và cách học">
+    <div><label for="exam-select">Chọn đề</label><select id="exam-select"></select></div>
+    <div><span class="control-label">Cách học</span><div class="mode-buttons" role="group" aria-label="Chế độ học"><button id="mode-exam" type="button" aria-pressed="true">📝 Làm đề</button><button id="mode-practice" type="button" aria-pressed="false">🌱 Luyện tập</button></div></div>
+    <button id="print-exam" type="button">🖨 In đề trắng</button>
+    <p id="mode-description"></p>
+  </section>
+  <details class="panel coverage-panel">
+    <summary>📚 Các đề đã phủ những nội dung nào?</summary>
+    <p id="coverage-summary"></p>
+    <p class="small">Đây là nội dung có trong bộ đề, không phải số bài con đã hoàn thành. Mỗi từ và câu có ít nhất một bài hỏi trực tiếp.</p>
+    <table class="coverage-table"><caption>Đối chiếu với đề cương HKI</caption><thead><tr><th scope="col">Unit</th><th scope="col">Từ/cụm từ</th><th scope="col">Câu</th><th scope="col">Luyện tập</th></tr></thead><tbody id="coverage-rows"></tbody></table>
+    <p><a href="resource/english-exams/Doi_chieu_de_cuong_Tieng_Anh_4_HKI.md">Xem từng từ, từng câu và bài tương ứng →</a></p>
+  </details>
+  <div class="layout">
+    <aside class="panel">
+      <h2>Hành trình làm bài</h2><p id="progress-text"></p><progress id="progress" max="24" value="0" aria-label="Số câu đã trả lời"></progress>
+      <h3>A. Trắc nghiệm</h3><nav id="nav-a" class="question-nav" aria-label="Câu trắc nghiệm"></nav>
+      <h3>B. Viết</h3><nav id="nav-b" class="question-nav" aria-label="Câu viết"></nav>
+      <p class="small">● Đã trả lời · ✓ Đúng/đã đối chiếu · ↻ Cần xem lại</p><p id="paper-description" class="small"></p>
+      <button class="primary" id="submit-exam" type="button">Nộp bài và xem kết quả</button>
+      <button id="revise" type="button" hidden>Tiếp tục sửa bài</button>
+      <div id="submit-confirm" hidden><p id="confirm-text"></p><button id="confirm-submit" type="button">Nộp bài hiện tại</button><button id="continue-exam" type="button">Làm tiếp</button></div>
+      <p id="save-status" class="small" role="status"></p>
+    </aside>
+    <div class="exam-column">
+      <section id="results" class="panel results" hidden aria-labelledby="results-title"><h2 id="results-title" tabindex="-1">Kết quả của con</h2><p id="score-text"></p><p id="writing-status"></p><p class="small">Mỗi câu có đáp án cố định tính 1 điểm; câu bỏ trống tính 0 điểm. Bài viết mở được đối chiếu riêng, không cộng vào điểm tự động.</p><details><summary>Xem từng câu để luyện lại</summary><div id="result-links"></div></details></section>
+      <section class="panel lesson" aria-labelledby="question-title">
+        <div class="lesson-heading"><div><span id="question-meta" class="eyebrow"></span><h2 id="question-title" tabindex="-1"></h2><p id="question-task"></p></div><img id="mascot" src="assets/mascot/meobeo-point.png" alt="Mèo Béo đồng hành" width="90" height="100"></div>
+        <div id="reading-context"></div>
+        <p id="question-prompt" class="question-prompt" lang="en"></p>
+        <div id="learning-tools"><div class="audio-settings"><button id="listen" type="button">🔊 Nghe tiếng Anh</button><button id="stop" type="button">■ Dừng đọc</button></div><p id="audio-status" role="status"></p><details id="hint"><summary>💡 Gợi ý tiếng Việt</summary><p id="hint-text"></p></details></div>
+        <form id="answer-form"><div id="answer-fields"></div><button id="check-answer" class="primary" type="submit">Kiểm tra câu này</button></form>
+        <div id="feedback" role="status" aria-live="polite"></div>
+        <div id="open-review" hidden><h3>Đối chiếu bài viết</h3><p>Đây là ví dụ. Thông tin của con có thể khác; hãy nhờ người lớn xem câu và đánh dấu từng ý đã viết đúng.</p><p id="model-answer" class="model-answer" lang="en"></p><div id="rubric"></div><p class="small">Con nhớ viết hoa đầu câu, tên riêng và thêm dấu câu nhé.</p></div>
+        <div class="navigation"><button id="previous" type="button">← Câu trước</button><button id="next" type="button">Câu tiếp →</button></div>
+      </section>
+    </div>
+  </div>
+  <footer><p>2 đề tổng hợp và 10 đề theo Unit, biên soạn từ toàn bộ từ vựng và mẫu câu trong đề cương Tiếng Anh HKI. Các bài vận dụng thêm nằm trong phạm vi HKI của tài liệu Global Success được cung cấp.</p><p><a href="resource/english-exams/De_on_Tieng_Anh_4_HKI.md">Bản đề để đọc / tải về</a> · <a href="resource/english-exams/Dap_an_Tieng_Anh_4_HKI.md">Đáp án dành cho người lớn</a> · <a href="resource/english-exams/Doi_chieu_de_cuong_Tieng_Anh_4_HKI.md">Bảng đối chiếu đề cương</a></p><p>Chú Ba dành tặng Yến Nhi 💛</p></footer>
+  <noscript>Hãy bật JavaScript để làm bài hoặc <a href="resource/english-exams/De_on_Tieng_Anh_4_HKI.md">mở bản đề tại đây</a>.</noscript>
+</main>
+<section id="print-sheet" aria-hidden="true"></section>
+</body>
+</html>
