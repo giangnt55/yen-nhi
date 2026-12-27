@@ -8,6 +8,11 @@ let work = {};
 let speechVersion = 0;
 const speech = window.speechSynthesis;
 const canRead = !!speech && 'SpeechSynthesisUtterance' in window;
+const feedbackAudioKey = 'yen-nhi-history-4-feedback-audio';
+let feedbackAudio = true;
+try { feedbackAudio = localStorage.getItem(feedbackAudioKey) !== 'false'; } catch { /* Keep the in-session default when storage is unavailable. */ }
+byId('feedback-audio').checked = feedbackAudio;
+byId('feedback-audio').disabled = !canRead;
 
 function fieldCount(q) { return q.type === 'choice' || q.type === 'essay' ? 1 : q.labels.length; }
 function newEntry(q) { return { answers: Array(fieldCount(q)).fill(q.type === 'essay' ? '' : null), checked: false, reviewed: false }; }
@@ -44,6 +49,22 @@ function stopReading() {
   if (canRead) speech.cancel();
   byId('audio-status').textContent = canRead ? '' : 'Thiết bị này chưa hỗ trợ đọc đề. Con vẫn có thể đọc và làm bài nhé.';
 }
+function speakVietnamese(text, status, finished) {
+  stopReading();
+  if (!canRead) return;
+  const token = speechVersion;
+  const utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = 'vi-VN'; utterance.rate = 0.85;
+  const voice = speech.getVoices().find(v => /^vi(?:-|_)/i.test(v.lang));
+  if (voice) utterance.voice = voice;
+  byId('audio-status').textContent = status;
+  utterance.onend = () => { if (token === speechVersion) byId('audio-status').textContent = finished; };
+  utterance.onerror = () => { if (token === speechVersion) byId('audio-status').textContent = 'Chưa đọc được. Hãy kiểm tra âm lượng và giọng tiếng Việt trên thiết bị.'; };
+  try { speech.speak(utterance); } catch { utterance.onerror(); }
+}
+function readFeedback(text) {
+  if (feedbackAudio && canRead) speakVietnamese(text, 'Mèo Béo đang đọc kết quả…', 'Con xem phần giải thích để hiểu bài hơn nhé.');
+}
 function updateNavigation() {
   const done = historyQuestions.filter(isDone).length;
   byId('progress').value = done;
@@ -64,6 +85,7 @@ function updateNavigation() {
   });
 }
 function changed(index,value) {
+  stopReading();
   const q = historyQuestions[currentQuestion];
   const entry = work[q.id];
   entry.answers[index] = value;
@@ -168,10 +190,23 @@ function goTo(index) {
 }
 byId('answer-form').onsubmit = event => {
   event.preventDefault();
+  stopReading();
   const q = historyQuestions[currentQuestion], entry = work[q.id];
   const ready = q.type === 'essay' ? entry.answers[0].trim().length > 0 : entry.answers.every(a => a !== null);
-  if (!ready) { byId('feedback').textContent = q.type === 'essay' ? 'Con thử viết câu trả lời trước khi xem gợi ý nhé.' : 'Con hãy trả lời đủ các ý rồi bấm kiểm tra nhé.'; return; }
+  if (!ready) {
+    const message = q.type === 'essay' ? 'Con thử viết câu trả lời trước khi xem gợi ý nhé.' : 'Con hãy trả lời đủ các ý rồi bấm kiểm tra nhé.';
+    byId('feedback').textContent = message; readFeedback(message); return;
+  }
   entry.checked = true; save(); renderFeedback(); updateNavigation();
+  if (q.type === 'essay') {
+    readFeedback('Con đã viết xong! Hãy đọc gợi ý và nhờ người lớn cùng đối chiếu bài nhé.');
+  } else {
+    const correct = entry.answers.filter((answer,index) => answer === q.answer[index]).length;
+    readFeedback(correct === q.answer.length
+      ? 'Đúng rồi! Con làm tốt lắm!'
+      : correct === 0 ? 'Chưa đúng rồi. Con xem giải thích và thử lại nhé!'
+      : `Con đúng ${correct} trên ${q.answer.length} ý. Hãy xem lại những ý chưa đúng nhé!`);
+  }
 };
 byId('reviewed').onchange = () => { work[historyQuestions[currentQuestion].id].reviewed = byId('reviewed').checked; save(); renderFeedback(); updateNavigation(); };
 byId('previous').onclick = () => goTo(currentQuestion - 1);
@@ -182,15 +217,19 @@ byId('retry').onclick = () => {
   goTo(next);
 };
 byId('read').onclick = () => {
-  stopReading(); if (!canRead) return;
-  const token = speechVersion, q = historyQuestions[currentQuestion];
+  const q = historyQuestions[currentQuestion];
   const text = [q.prompt, ...(q.labels || []), ...(q.options || [])].join('. ');
-  const utterance = new SpeechSynthesisUtterance(text); utterance.lang = 'vi-VN'; utterance.rate = 0.85;
-  const voice = speech.getVoices().find(v => /^vi(?:-|_)/i.test(v.lang)); if (voice) utterance.voice = voice;
-  byId('audio-status').textContent = 'Mèo Béo đang đọc đề…';
-  utterance.onend = () => { if (token === speechVersion) byId('audio-status').textContent = 'Đến lượt con trả lời nhé!'; };
-  utterance.onerror = () => { if (token === speechVersion) byId('audio-status').textContent = 'Chưa đọc được. Hãy kiểm tra âm lượng và giọng tiếng Việt trên thiết bị.'; };
-  try { speech.speak(utterance); } catch { utterance.onerror(); }
+  speakVietnamese(text, 'Mèo Béo đang đọc đề…', 'Đến lượt con trả lời nhé!');
+};
+byId('feedback-audio').onchange = () => {
+  feedbackAudio = byId('feedback-audio').checked;
+  stopReading();
+  try {
+    localStorage.setItem(feedbackAudioKey,String(feedbackAudio));
+    byId('audio-preference-status').textContent = feedbackAudio ? 'Đã bật đọc kết quả.' : 'Đã tắt tự đọc kết quả. Con vẫn có thể bấm Nghe đề bài.';
+  } catch {
+    byId('audio-preference-status').textContent = `Đã ${feedbackAudio ? 'bật' : 'tắt'} đọc kết quả trong lần mở này; trình duyệt chưa cho lưu lựa chọn.`;
+  }
 };
 byId('stop').onclick = stopReading;
 byId('read').disabled = !canRead; byId('stop').disabled = !canRead;
