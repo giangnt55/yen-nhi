@@ -78,7 +78,7 @@ const papers=units.map(unit=>{
     }else{
       const words=item.en.replace(/[.?!]$/,'').split(' ');
       const shuffled=words.slice(1).concat(words[0]);
-      b.push({...common,type:'write',task:`Sắp xếp các từ thành câu. Nghĩa: ${item.vi}`,prompt:`${shuffled.join(' / ')} / ${item.en.slice(-1)}`,answers:[item.en,...(sentenceAliases[item.en]||[])],hint:`Bắt đầu câu bằng “${words[0]}”. Dùng đủ các từ và chú ý trật tự câu.`});
+      b.push({...common,type:'write',interaction:'reorder',tokens:shuffled,punctuation:item.en.slice(-1),task:`Sắp xếp các từ thành câu. Nghĩa: ${item.vi}`,prompt:`${shuffled.join(' / ')} / ${item.en.slice(-1)}`,answers:[item.en,...(sentenceAliases[item.en]||[])],hint:`Bắt đầu câu bằng “${words[0]}”. Dùng đủ các từ và chú ý trật tự câu.`});
     }
   }
   const extra=extensions[unit.id-1];

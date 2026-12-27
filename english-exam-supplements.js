@@ -411,6 +411,14 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "I’m from Viet Nam. = Mình đến từ Việt Nam.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "from",
+          "Viet",
+          "Nam",
+          "I’m"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Mình đến từ Việt Nam.",
         "prompt": "from / Viet / Nam / I’m / .",
         "answers": [
@@ -429,6 +437,14 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "He is from Britain. = Bạn ấy (nam) đến từ nước Anh.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "is",
+          "from",
+          "Britain",
+          "He"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Bạn ấy (nam) đến từ nước Anh.",
         "prompt": "is / from / Britain / He / .",
         "answers": [
@@ -838,6 +854,13 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "It’s seven thirty. = Bây giờ là bảy giờ ba mươi.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "seven",
+          "thirty",
+          "It’s"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Bây giờ là bảy giờ ba mươi.",
         "prompt": "seven / thirty / It’s / .",
         "answers": [
@@ -856,6 +879,16 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "I get up at six o’clock. = Mình thức dậy lúc sáu giờ đúng.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "get",
+          "up",
+          "at",
+          "six",
+          "o’clock",
+          "I"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Mình thức dậy lúc sáu giờ đúng.",
         "prompt": "get / up / at / six / o’clock / I / .",
         "answers": [
@@ -875,6 +908,16 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "She goes to school at seven. = Bạn ấy (nữ) đi học lúc bảy giờ.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "goes",
+          "to",
+          "school",
+          "at",
+          "seven",
+          "She"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Bạn ấy (nữ) đi học lúc bảy giờ.",
         "prompt": "goes / to / school / at / seven / She / .",
         "answers": [
@@ -1355,6 +1398,12 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "It’s Monday. = Hôm nay là thứ Hai.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "Monday",
+          "It’s"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Hôm nay là thứ Hai.",
         "prompt": "Monday / It’s / .",
         "answers": [
@@ -1373,6 +1422,13 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "I play football. = Mình chơi bóng đá.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "play",
+          "football",
+          "I"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Mình chơi bóng đá.",
         "prompt": "play / football / I / .",
         "answers": [
@@ -1391,6 +1447,16 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "What does she do on Tuesdays? = Bạn ấy (nữ) làm gì vào các ngày thứ Ba?",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "does",
+          "she",
+          "do",
+          "on",
+          "Tuesdays",
+          "What"
+        ],
+        "punctuation": "?",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Bạn ấy (nữ) làm gì vào các ngày thứ Ba?",
         "prompt": "does / she / do / on / Tuesdays / What / ?",
         "answers": [
@@ -1410,6 +1476,13 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "He reads books. = Bạn ấy (nam) đọc sách.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "reads",
+          "books",
+          "He"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Bạn ấy (nam) đọc sách.",
         "prompt": "reads / books / He / .",
         "answers": [
@@ -2088,6 +2161,13 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "It’s in March. = Vào tháng Ba.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "in",
+          "March",
+          "It’s"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Vào tháng Ba.",
         "prompt": "in / March / It’s / .",
         "answers": [
@@ -2106,6 +2186,14 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "When is her birthday? = Sinh nhật của bạn ấy (nữ) vào khi nào?",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "is",
+          "her",
+          "birthday",
+          "When"
+        ],
+        "punctuation": "?",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Sinh nhật của bạn ấy (nữ) vào khi nào?",
         "prompt": "is / her / birthday / When / ?",
         "answers": [
@@ -2124,6 +2212,16 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "What do you want to eat? = Bạn muốn ăn gì?",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "do",
+          "you",
+          "want",
+          "to",
+          "eat",
+          "What"
+        ],
+        "punctuation": "?",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Bạn muốn ăn gì?",
         "prompt": "do / you / want / to / eat / What / ?",
         "answers": [
@@ -2142,6 +2240,16 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "What do you want to drink? = Bạn muốn uống gì?",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "do",
+          "you",
+          "want",
+          "to",
+          "drink",
+          "What"
+        ],
+        "punctuation": "?",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Bạn muốn uống gì?",
         "prompt": "do / you / want / to / drink / What / ?",
         "answers": [
@@ -2648,6 +2756,13 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "I can cook. = Mình có thể nấu ăn.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "can",
+          "cook",
+          "I"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Mình có thể nấu ăn.",
         "prompt": "can / cook / I / .",
         "answers": [
@@ -2666,6 +2781,13 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "Yes, I can. = Có, mình có thể làm được.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "I",
+          "can",
+          "Yes,"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Có, mình có thể làm được.",
         "prompt": "I / can / Yes, / .",
         "answers": [
@@ -2684,6 +2806,15 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "Can he play the piano? = Bạn ấy (nam) có biết chơi đàn piano không?",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "he",
+          "play",
+          "the",
+          "piano",
+          "Can"
+        ],
+        "punctuation": "?",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Bạn ấy (nam) có biết chơi đàn piano không?",
         "prompt": "he / play / the / piano / Can / ?",
         "answers": [
@@ -2702,6 +2833,13 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "Yes, he can. = Có, bạn ấy (nam) có thể làm được.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "he",
+          "can",
+          "Yes,"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Có, bạn ấy (nam) có thể làm được.",
         "prompt": "he / can / Yes, / .",
         "answers": [
@@ -2720,6 +2858,13 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "No, he can’t. = Không, bạn ấy (nam) không thể làm được.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "he",
+          "can’t",
+          "No,"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Không, bạn ấy (nam) không thể làm được.",
         "prompt": "he / can’t / No, / .",
         "answers": [
@@ -3092,6 +3237,14 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "It’s in the city. = Trường ở thành phố.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "in",
+          "the",
+          "city",
+          "It’s"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Trường ở thành phố.",
         "prompt": "in / the / city / It’s / .",
         "answers": [
@@ -3110,6 +3263,13 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "There is one. = Có một phòng.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "is",
+          "one",
+          "There"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Có một phòng.",
         "prompt": "is / one / There / .",
         "answers": [
@@ -3128,6 +3288,18 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "There is a big playground at my school. = Có một sân chơi lớn ở trường mình.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "is",
+          "a",
+          "big",
+          "playground",
+          "at",
+          "my",
+          "school",
+          "There"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Có một sân chơi lớn ở trường mình.",
         "prompt": "is / a / big / playground / at / my / school / There / .",
         "answers": [
@@ -3501,6 +3673,15 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "I have English and Maths. = Mình có môn Tiếng Anh và Toán.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "have",
+          "English",
+          "and",
+          "Maths",
+          "I"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Mình có môn Tiếng Anh và Toán.",
         "prompt": "have / English / and / Maths / I / .",
         "answers": [
@@ -3520,6 +3701,17 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "I have it on Mondays and Fridays. = Mình có môn đó vào các ngày thứ Hai và thứ Sáu.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "have",
+          "it",
+          "on",
+          "Mondays",
+          "and",
+          "Fridays",
+          "I"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Mình có môn đó vào các ngày thứ Hai và thứ Sáu.",
         "prompt": "have / it / on / Mondays / and / Fridays / I / .",
         "answers": [
@@ -3541,6 +3733,16 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "What subjects does she have today? = Hôm nay bạn ấy (nữ) có những môn học nào?",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "subjects",
+          "does",
+          "she",
+          "have",
+          "today",
+          "What"
+        ],
+        "punctuation": "?",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Hôm nay bạn ấy (nữ) có những môn học nào?",
         "prompt": "subjects / does / she / have / today / What / ?",
         "answers": [
@@ -3559,6 +3761,15 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "She has Maths and PE. = Bạn ấy (nữ) có môn Toán và Thể dục.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "has",
+          "Maths",
+          "and",
+          "PE",
+          "She"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Bạn ấy (nữ) có môn Toán và Thể dục.",
         "prompt": "has / Maths / and / PE / She / .",
         "answers": [
@@ -3867,6 +4078,12 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "It’s English. = Đó là môn Tiếng Anh.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "English",
+          "It’s"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Đó là môn Tiếng Anh.",
         "prompt": "English / It’s / .",
         "answers": [
@@ -3885,6 +4102,18 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "Because I want to be an English teacher. = Vì mình muốn trở thành giáo viên Tiếng Anh.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "I",
+          "want",
+          "to",
+          "be",
+          "an",
+          "English",
+          "teacher",
+          "Because"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Vì mình muốn trở thành giáo viên Tiếng Anh.",
         "prompt": "I / want / to / be / an / English / teacher / Because / .",
         "answers": [
@@ -3903,6 +4132,12 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "It’s Art. = Đó là môn Mĩ thuật.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "Art",
+          "It’s"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Đó là môn Mĩ thuật.",
         "prompt": "Art / It’s / .",
         "answers": [
@@ -4233,6 +4468,13 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "Yes, it is. = Đúng vậy.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "it",
+          "is",
+          "Yes,"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Đúng vậy.",
         "prompt": "it / is / Yes, / .",
         "answers": [
@@ -4251,6 +4493,14 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "When’s your Sports Day? = Ngày hội thể thao của bạn diễn ra khi nào?",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "your",
+          "Sports",
+          "Day",
+          "When’s"
+        ],
+        "punctuation": "?",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Ngày hội thể thao của bạn diễn ra khi nào?",
         "prompt": "your / Sports / Day / When’s / ?",
         "answers": [
@@ -4269,6 +4519,17 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "What do you do on Sports Day? = Các bạn làm gì trong ngày hội thể thao?",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "do",
+          "you",
+          "do",
+          "on",
+          "Sports",
+          "Day",
+          "What"
+        ],
+        "punctuation": "?",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Các bạn làm gì trong ngày hội thể thao?",
         "prompt": "do / you / do / on / Sports / Day / What / ?",
         "answers": [
@@ -4666,6 +4927,13 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "Yes, I was. = Có, mình đã ở đó.",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "I",
+          "was",
+          "Yes,"
+        ],
+        "punctuation": ".",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Có, mình đã ở đó.",
         "prompt": "I / was / Yes, / .",
         "answers": [
@@ -4684,6 +4952,15 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "Where were you last summer? = Mùa hè trước bạn ở đâu?",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "were",
+          "you",
+          "last",
+          "summer",
+          "Where"
+        ],
+        "punctuation": "?",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Mùa hè trước bạn ở đâu?",
         "prompt": "were / you / last / summer / Where / ?",
         "answers": [
@@ -4703,6 +4980,14 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "Where was she yesterday? = Hôm qua bạn ấy (nữ) ở đâu?",
         "type": "write",
+        "interaction": "reorder",
+        "tokens": [
+          "was",
+          "she",
+          "yesterday",
+          "Where"
+        ],
+        "punctuation": "?",
         "task": "Sắp xếp các từ thành câu. Nghĩa: Hôm qua bạn ấy (nữ) ở đâu?",
         "prompt": "was / she / yesterday / Where / ?",
         "answers": [

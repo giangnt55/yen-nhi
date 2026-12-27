@@ -6,7 +6,8 @@
   const choice = (id, unit, prompt, options, answer, hint, explanation, extra = {}) =>
     ({ id, unit, section: 'A', type: 'choice', prompt, options, answer, hint, explanation, ...extra });
   const write = (id, unit, task, prompt, answers, hint, explanation, extra = {}) =>
-    ({ id, unit, section: 'B', type: 'write', task, prompt, answers, hint, explanation, ...extra });
+    ({ id, unit, section: 'B', type: 'write', task, prompt, answers, hint, explanation,
+      ...(task.startsWith('Sắp xếp') ? {interaction:'reorder',tokens:prompt.split('/').map(s=>s.trim()).filter(s=>s&&!/^[.?!]$/.test(s)),punctuation:prompt.slice(-1)} : {}), ...extra });
   root.englishExams = [
     {
       id: 'garden-1', title: 'Đề 1 · Một ngày ở khu vườn',

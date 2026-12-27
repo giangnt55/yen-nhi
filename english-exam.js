@@ -140,6 +140,48 @@ function contextFor(q,container) {
     table.append(head,body);container.append(table);
   }
 }
+function renderWordTiles(q,fields){
+  const area=node('div',undefined,'word-builder');
+  area.append(node('p','Bấm các thẻ theo thứ tự để ghép câu. Bấm một thẻ trong câu để trả lại. Dấu câu sẽ được thêm khi con chọn đủ thẻ.','answer-note'));
+  const chosenLabel=node('h3','Câu con đã xếp:');chosenLabel.id='chosen-words-title';
+  const chosen=node('div',undefined,'word-answer-tiles');chosen.setAttribute('role','group');chosen.setAttribute('aria-labelledby',chosenLabel.id);
+  const preview=node('p',undefined,'word-preview');preview.lang='en';preview.setAttribute('aria-live','polite');
+  const bankLabel=node('h3','Các thẻ để chọn:');bankLabel.id='available-words-title';
+  const bank=node('div',undefined,'word-bank-tiles');bank.setAttribute('role','group');bank.setAttribute('aria-labelledby',bankLabel.id);
+  const actions=node('div',undefined,'word-actions');
+  const undo=node('button','↶ Bỏ từ cuối'),clear=node('button','↺ Xếp lại từ đầu');undo.type=clear.type='button';undo.id='undo-word';clear.id='clear-words';actions.append(undo,clear);
+  const status=node('p',undefined,'answer-note');status.id='word-count';
+  const update=order=>{
+    if(state().submitted)return;
+    stopSpeech();state().orders[q.id]=order;
+    changeAnswer(core.composeOrder(q,order));draw();
+  };
+  function draw(){
+    const order=state().orders[q.id];
+    const legacy=order===null,selected=order||[];
+    chosen.replaceChildren();bank.replaceChildren();
+    if(legacy)chosen.append(node('p',`Câu trả lời đã lưu: ${state().answers[q.id]}. Bấm “Xếp lại từ đầu” để ghép lại bằng các thẻ.`));
+    else if(!selected.length)chosen.append(node('p','Con bấm từ đầu tiên ở bên dưới nhé.','word-placeholder'));
+    selected.forEach((tokenIndex,position)=>{
+      const button=node('button',q.tokens[tokenIndex],'word-tile selected-word');button.type='button';button.lang='en';button.dataset.tokenIndex=String(tokenIndex);
+      button.disabled=state().submitted;button.setAttribute('aria-label',`Trả lại thẻ ${q.tokens[tokenIndex]}, vị trí ${position+1}`);
+      button.onclick=()=>{update(selected.filter((_,i)=>i!==position));bank.querySelector(`[data-token-index="${tokenIndex}"]`)?.focus();};chosen.append(button);
+    });
+    q.tokens.forEach((text,index)=>{
+      const button=node('button',text,'word-tile');button.type='button';button.lang='en';button.dataset.tokenIndex=String(index);
+      button.disabled=state().submitted||legacy||selected.includes(index);
+      button.setAttribute('aria-label',`Chọn thẻ ${text}`);
+      button.onclick=()=>{update([...selected,index]);const next=bank.querySelector('button:not(:disabled)');(next||undo).focus();};bank.append(button);
+    });
+    undo.disabled=state().submitted||legacy||!selected.length;
+    clear.disabled=state().submitted||(!legacy&&!selected.length);
+    undo.onclick=()=>{update(selected.slice(0,-1));if(undo.disabled)bank.querySelector('button:not(:disabled)')?.focus();};
+    clear.onclick=()=>{update([]);bank.querySelector('button:not(:disabled)')?.focus();};
+    preview.textContent=legacy?'':core.composeOrder(q,selected);
+    status.textContent=legacy?'Bài làm đã lưu vẫn được giữ nguyên.':`Đã chọn ${selected.length}/${q.tokens.length} thẻ${selected.length===q.tokens.length?' · Con có thể kiểm tra câu này.':'. Con chọn đủ các thẻ nhé.'}`;
+  }
+  area.append(chosenLabel,chosen,preview,bankLabel,bank,actions,status);fields.append(area);draw();
+}
 function render() {
   stopSpeech();
   const q=question(), value=state().answers[q.id];
@@ -168,6 +210,8 @@ function render() {
       const label=node('label',undefined,'answer-option');const input=node('input');input.type='radio';input.name='answer';input.value=String(index);input.checked=value===index;input.onchange=()=>changeAnswer(index);
       const span=node('span',`${String.fromCharCode(65+index)}. ${option}`);span.lang=q.optionsLang||'en';label.append(input,span);fieldset.append(label);
     });fields.append(fieldset);
+  }else if(q.interaction==='reorder'){
+    renderWordTiles(q,fields);
   }else{
     const label=node('label','Câu trả lời của con:','answer-label');const input=node(q.type==='open'?'textarea':'input');
     if(q.type==='write') input.type='text';
@@ -203,7 +247,7 @@ el('exam-select').onchange=()=>{const index=exams.findIndex(item=>item.id===el('
 el('mode-exam').onclick=()=>{mode='exam';persist();render();};el('mode-practice').onclick=()=>{mode='practice';persist();render();};
 el('answer-form').onsubmit=event=>{
   event.preventDefault();if(mode!=='practice'||state().submitted)return;
-  const q=question();if(!core.answered(q,state().answers[q.id])){el('feedback').textContent='Con hãy thử trả lời trước khi kiểm tra nhé.';return;}
+  const q=question();if(!core.answered(q,state().answers[q.id])){el('feedback').textContent=q.interaction==='reorder'?'Con hãy chọn đủ các thẻ để ghép câu rồi kiểm tra nhé.':'Con hãy thử trả lời trước khi kiểm tra nhé.';return;}
   state().checked[q.id]=true;persist();showFeedback();updateOverview();
 };
 el('submit-exam').onclick=()=>{
