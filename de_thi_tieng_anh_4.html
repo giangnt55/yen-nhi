@@ -10,6 +10,7 @@
   <script src="english-exam-supplements.js" defer></script>
   <script src="english-exam-core.js" defer></script>
   <script src="english-exam.js" defer></script>
+  <link rel="stylesheet" href="learning-garden.css">
 </head>
 <body>
 <main>
@@ -39,6 +40,8 @@
       <p class="small">● Đã trả lời · ✓ Đúng/đã đối chiếu · ↻ Cần xem lại</p><p id="paper-description" class="small"></p>
       <button class="primary" id="submit-exam" type="button">Nộp bài và xem kết quả</button>
       <button id="revise" type="button" hidden>Tiếp tục sửa bài</button>
+      <button id="reset-exam" type="button" aria-expanded="false" aria-controls="reset-confirm">↺ Xóa đáp án và làm lại</button>
+      <div id="reset-confirm" hidden><p id="reset-text"></p><button id="confirm-reset" type="button">Xóa đáp án đề này</button><button id="cancel-reset" type="button">Giữ bài đang làm</button></div>
       <div id="submit-confirm" hidden><p id="confirm-text"></p><button id="confirm-submit" type="button">Nộp bài hiện tại</button><button id="continue-exam" type="button">Làm tiếp</button></div>
       <p id="save-status" class="small" role="status"></p>
     </aside>

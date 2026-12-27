@@ -198,6 +198,8 @@ function renderPaperWriting(q,fields){
 }
 function render() {
   stopSpeech();
+  el('reset-confirm').hidden=true;
+  el('reset-exam').setAttribute('aria-expanded','false');
   const q=question(), value=state().answers[q.id];
   el('submit-confirm').hidden=true;
   el('exam-select').value=exam().id;
@@ -256,6 +258,25 @@ coverage.units.forEach(unit=>{
   const cell=node('td'),button=node('button',`Mở đề ${unit.id+2}`);button.type='button';
   button.onclick=()=>{examIndex=exams.findIndex(item=>item.id===unit.examId);persist();render();el('question-title').focus({preventScroll:true});el('question-title').scrollIntoView({block:'nearest'});};cell.append(button);row.append(cell);el('coverage-rows').append(row);
 });
+el('reset-exam').onclick=()=>{
+  el('submit-confirm').hidden=true;
+  el('reset-text').textContent=`Xóa toàn bộ đáp án và điểm của “${exam().title}” để làm lại từ câu đầu? Bài làm của các đề khác vẫn được giữ.`;
+  el('reset-confirm').hidden=false;
+  el('reset-exam').setAttribute('aria-expanded','true');
+  el('cancel-reset').focus();
+};
+el('cancel-reset').onclick=()=>{
+  el('reset-confirm').hidden=true;
+  el('reset-exam').setAttribute('aria-expanded','false');
+  el('reset-exam').focus();
+};
+el('confirm-reset').onclick=()=>{
+  states[exam().id]=core.cleanState(exam(),{});
+  positions[exam().id]=0;
+  persist();render();
+  el('question-title').focus({preventScroll:true});
+  el('question-title').scrollIntoView({block:'nearest'});
+};
 el('exam-select').onchange=()=>{const index=exams.findIndex(item=>item.id===el('exam-select').value);if(index<0)return;examIndex=index;persist();render();};
 el('mode-exam').onclick=()=>{mode='exam';persist();render();};el('mode-practice').onclick=()=>{mode='practice';persist();render();};
 el('answer-form').onsubmit=event=>{

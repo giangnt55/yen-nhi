@@ -1,0 +1,23 @@
+/* Calm garden scenery stays behind the learning cards. */
+body{background:#e5eedc}
+body::before{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(#f5fafb15,#e8f0df20),url('assets/garden-background.jpg') center center/cover no-repeat;pointer-events:none}
+body{isolation:isolate}
+.sun-el,.clouds,.tree-row{display:none}
+.subject-mascot{display:block;margin:0 auto 12px;object-fit:contain}
+.header h1{color:#284e3b;text-shadow:0 2px 0 #ffffffb3}
+.header h1 span{color:#9b610c}
+.header-sub{color:#345c48;text-shadow:0 1px 4px #fff;font-weight:800}
+.section-label{color:#284e3b;text-shadow:0 1px 5px #ffffffd9}
+.section-label::after{background:#6d90794d}
+.game-card{box-shadow:0 8px 30px #23443126}
+.card-body{height:100%;display:flex;flex-direction:column}
+.card-body .card-btn{margin-top:auto}
+.card-meta{margin-bottom:16px}
+.butterfly{width:44px;height:38px;left:3vw;top:38vh;animation:garden-flight 19s ease-in-out infinite;filter:drop-shadow(0 3px 3px #233b3826);z-index:0}
+.butterfly svg{width:100%;height:100%;overflow:visible}
+.butterfly .wing{transform-box:fill-box;transform-origin:center;animation:wingbeat .7s ease-in-out infinite alternate}
+.butterfly.second{left:auto;right:4vw;top:68vh;animation:garden-flight 23s -8s ease-in-out infinite;filter:hue-rotate(155deg) drop-shadow(0 3px 3px #233b3826);width:34px}
+@keyframes wingbeat{from{transform:scaleX(1)}to{transform:scaleX(.35)}}
+@keyframes garden-flight{0%,100%{transform:translate(0,0) rotate(-15deg)}25%{transform:translate(34px,-80px) rotate(16deg)}50%{transform:translate(-12px,-140px) rotate(-10deg)}75%{transform:translate(18px,-55px) rotate(12deg)}}
+@media(max-width:600px){body::before{background-position:45% center}.butterfly{width:26px;left:1vw}.butterfly.second{right:1vw;width:22px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

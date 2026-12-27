@@ -1,14 +1,15 @@
 'use strict';
 const historyQuestions = window.historyQuestions;
 const byId = id => document.getElementById(id);
-const storageKey = 'yen-nhi-history-4-hk1-v1';
+const subjectConfig = window.subjectConfig || {};
+const storageKey = subjectConfig.storageKey || 'yen-nhi-history-4-hk1-v1';
 const names = { choice: 'Chọn một đáp án', boolean: 'Đúng hay sai?', match: 'Nối ý bằng cách chọn đáp án', fill: 'Chọn từ điền vào chỗ trống', essay: 'Tập viết câu trả lời' };
 let currentQuestion = 0;
 let work = {};
 let speechVersion = 0;
 const speech = window.speechSynthesis;
 const canRead = !!speech && 'SpeechSynthesisUtterance' in window;
-const feedbackAudioKey = 'yen-nhi-history-4-feedback-audio';
+const feedbackAudioKey = subjectConfig.storageKey ? `${storageKey}-feedback-audio` : 'yen-nhi-history-4-feedback-audio';
 let feedbackAudio = true;
 try { feedbackAudio = localStorage.getItem(feedbackAudioKey) !== 'false'; } catch { /* Keep the in-session default when storage is unavailable. */ }
 byId('feedback-audio').checked = feedbackAudio;
@@ -207,6 +208,12 @@ function render() {
       };
       wrapper.append(select, selected); fields.append(wrapper);
     });
+  } else if (subjectConfig.notebook) {
+    fields.append(make('p','Con làm bài vào vở và nhờ người lớn chấm tay. Không cần gõ trên máy.'));
+    const label=make('label','Con đã làm bài vào vở', 'review-label');
+    const input=make('input');input.type='checkbox';input.checked=!!entry.answers[0];
+    input.onchange=()=>changed(0,input.checked?'Đã làm bài vào vở':'');
+    label.prepend(input);fields.append(label);
   } else {
     const label = make('label','Câu trả lời của con:'); const textarea = make('textarea'); textarea.maxLength = 5000; textarea.value = entry.answers[0]; textarea.placeholder = 'Con thử viết bằng lời của mình nhé…';
     textarea.oninput = () => changed(0,textarea.value); label.append(textarea); fields.append(label);
@@ -266,6 +273,14 @@ byId('feedback-audio').onchange = () => {
   }
 };
 byId('stop').onclick = stopReading;
+if(byId('reset-subject')){
+  byId('reset-subject').onclick=()=>{byId('reset-confirm').hidden=false;};
+  byId('cancel-reset').onclick=()=>{byId('reset-confirm').hidden=true;};
+  byId('confirm-reset').onclick=()=>{
+    historyQuestions.forEach(q=>{work[q.id]=newEntry(q);});
+    byId('reset-confirm').hidden=true;byId('finish-status').textContent='';save();goTo(0);
+  };
+}
 byId('finish-history').onclick=finishHistory;
 byId('finish-history-bottom').onclick=finishHistory;
 byId('read').disabled = !canRead; byId('stop').disabled = !canRead;
