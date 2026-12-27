@@ -66,10 +66,11 @@ function readFeedback(text) {
   if (feedbackAudio && canRead) speakVietnamese(text, 'Mèo Béo đang đọc kết quả…', 'Con xem phần giải thích để hiểu bài hơn nhé.');
 }
 function updateNavigation() {
-  const done = historyQuestions.filter(isDone).length;
-  byId('progress').value = done;
-  byId('progress-text').textContent = `Đã hoàn thành ${done}/${historyQuestions.length} câu 🌱`;
-  byId('celebration').hidden = done !== historyQuestions.length;
+  const result = window.HistoryScore.summarize(historyQuestions,work);
+  byId('progress').max = result.automatic;
+  byId('progress').value = result.checked;
+  byId('progress-text').textContent = `Đã kiểm tra ${result.checked}/${result.automatic} câu chấm tự động · ${result.manual} câu tự luận chấm tay`;
+  byId('celebration').hidden = result.checked !== result.automatic;
   byId('question-nav').replaceChildren();
   historyQuestions.forEach((q,index) => {
     const entry = work[q.id];
@@ -83,6 +84,36 @@ function updateNavigation() {
     button.onclick = () => goTo(index);
     byId('question-nav').append(button);
   });
+  updateFinalScore(result);
+}
+function updateFinalScore(result) {
+  const finished=result.automatic>0&&result.checked===result.automatic;
+  byId('history-results').hidden=!finished;
+  if(!finished)return;
+  byId('history-score').textContent=`${result.points.toLocaleString('vi-VN',{minimumFractionDigits:1,maximumFractionDigits:1})}/10 điểm`;
+  byId('history-score-detail').textContent=`Đúng ${result.correct}/${result.total} ý trong ${result.automatic} câu chấm tự động.`;
+  byId('history-manual-status').textContent=`Tự luận: ${result.manual} câu chấm tay, đã viết ${result.manualAnswered}/${result.manual} câu. Không cộng hoặc trừ vào điểm tự động.`;
+  byId('history-score-links').replaceChildren();
+  result.rows.forEach(row=>{
+    const button=make('button',`Câu ${row.id}: ${row.correct}/${row.total} ý đúng`);button.type='button';
+    button.onclick=()=>goTo(historyQuestions.findIndex(q=>q.id===row.id));byId('history-score-links').append(button);
+  });
+}
+function focusFinalScore(){
+  byId('history-results-title').focus({preventScroll:true});
+  byId('history-results-title').scrollIntoView({block:'nearest'});
+}
+function finishHistory(){
+  const result=window.HistoryScore.summarize(historyQuestions,work);
+  stopReading();
+  if(result.missing.length){
+    goTo(historyQuestions.findIndex(q=>q.id===result.missing[0]));
+    byId('finish-status').textContent=`Còn ${result.missing.length} câu chấm tự động chưa trả lời đủ. Con làm tiếp từ câu ${result.missing[0]} nhé. Tự luận có thể để chấm tay.`;
+    return;
+  }
+  historyQuestions.filter(q=>q.type!=='essay').forEach(q=>{work[q.id].checked=true;});
+  byId('finish-status').textContent='Đã chấm xong phần tự động.';
+  save();renderFeedback();updateNavigation();focusFinalScore();
 }
 function changed(index,value) {
   stopReading();
@@ -94,6 +125,7 @@ function changed(index,value) {
   byId('feedback').replaceChildren();
   byId('essay-review').hidden = true;
   byId('mascot').src = 'assets/mascot/meobeo-point.png';
+  byId('finish-status').textContent='';
   save(); updateNavigation();
 }
 function renderFeedback() {
@@ -197,7 +229,9 @@ byId('answer-form').onsubmit = event => {
     const message = q.type === 'essay' ? 'Con thử viết câu trả lời trước khi xem gợi ý nhé.' : 'Con hãy trả lời đủ các ý rồi bấm kiểm tra nhé.';
     byId('feedback').textContent = message; readFeedback(message); return;
   }
+  const scoreWasVisible=!byId('history-results').hidden;
   entry.checked = true; save(); renderFeedback(); updateNavigation();
+  if(!scoreWasVisible&&!byId('history-results').hidden)focusFinalScore();
   if (q.type === 'essay') {
     readFeedback('Con đã viết xong! Hãy đọc gợi ý và nhờ người lớn cùng đối chiếu bài nhé.');
   } else {
@@ -232,6 +266,8 @@ byId('feedback-audio').onchange = () => {
   }
 };
 byId('stop').onclick = stopReading;
+byId('finish-history').onclick=finishHistory;
+byId('finish-history-bottom').onclick=finishHistory;
 byId('read').disabled = !canRead; byId('stop').disabled = !canRead;
 window.addEventListener('pagehide',stopReading);
 render();

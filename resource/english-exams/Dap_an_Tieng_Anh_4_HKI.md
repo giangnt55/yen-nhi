@@ -4,6 +4,8 @@ Mỗi câu có đáp án cố định tính 1 điểm. Tổng điểm tự độ
 
 Câu viết cố định chấp nhận chữ hoa/thường, dấu câu, khoảng trắng và dạng viết tắt tương đương. Các đáp án hợp lí khác cần người lớn đối chiếu. Vẫn nhắc trẻ viết hoa và chấm câu đúng.
 
+Trên giao diện, điểm phần tự động được quy đổi về thang 10: số câu có đáp án cố định đúng / tổng số câu có đáp án cố định × 10, làm tròn 1 chữ số thập phân. Bài viết mở để chấm tay riêng; có thể để trống mà không bị trừ điểm tự động.
+
 ## Đề 1 · Một ngày ở khu vườn
 
 Điểm tự động tối đa: 23. Bài viết mở: 1.

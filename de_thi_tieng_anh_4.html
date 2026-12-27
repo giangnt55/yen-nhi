@@ -43,7 +43,7 @@
       <p id="save-status" class="small" role="status"></p>
     </aside>
     <div class="exam-column">
-      <section id="results" class="panel results" hidden aria-labelledby="results-title"><h2 id="results-title" tabindex="-1">Kết quả của con</h2><p id="score-text"></p><p id="writing-status"></p><p class="small">Mỗi câu có đáp án cố định tính 1 điểm; câu bỏ trống tính 0 điểm. Bài viết mở được đối chiếu riêng, không cộng vào điểm tự động.</p><details><summary>Xem từng câu để luyện lại</summary><div id="result-links"></div></details></section>
+      <section id="results" class="panel results" hidden aria-labelledby="results-title"><h2 id="results-title" tabindex="-1">Kết quả phần chấm tự động</h2><p id="score-ten" class="total-score"></p><p id="score-text"></p><p id="writing-status"></p><p class="small">Điểm phần tự động = số câu có đáp án cố định đúng / tổng số câu đó × 10, làm tròn 1 chữ số thập phân. Câu bỏ trống tính 0 điểm. Đoạn viết mở chấm tay, không tính vào điểm này.</p><details><summary>Xem từng câu để luyện lại</summary><div id="result-links"></div></details></section>
       <section class="panel lesson" aria-labelledby="question-title">
         <div class="lesson-heading"><div><span id="question-meta" class="eyebrow"></span><h2 id="question-title" tabindex="-1"></h2><p id="question-task"></p></div><img id="mascot" src="assets/mascot/meobeo-point.png" alt="Mèo Béo đồng hành" width="90" height="100"></div>
         <div id="reading-context"></div>
@@ -53,6 +53,7 @@
         <div id="feedback" role="status" aria-live="polite"></div>
         <div id="open-review" hidden><h3>Đối chiếu bài viết</h3><p>Đây là ví dụ. Thông tin của con có thể khác; hãy nhờ người lớn xem câu và đánh dấu từng ý đã viết đúng.</p><p id="model-answer" class="model-answer" lang="en"></p><div id="rubric"></div><p class="small">Con nhớ viết hoa đầu câu, tên riêng và thêm dấu câu nhé.</p></div>
         <div class="navigation"><button id="previous" type="button">← Câu trước</button><button id="next" type="button">Câu tiếp →</button></div>
+        <div id="ready-to-score" class="completion" hidden><p>🌟 Con đã trả lời hết phần chấm tự động. Có thể nộp bài để xem điểm; đoạn viết mở chấm tay riêng.</p><button class="primary" id="finish-english" type="button">🏆 Nộp bài và xem điểm</button></div>
       </section>
     </div>
   </div>

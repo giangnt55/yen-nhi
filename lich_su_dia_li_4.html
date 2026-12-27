@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="english.css">
   <link rel="stylesheet" href="history.css">
   <script src="history-data.js" defer></script>
+  <script src="history-score.js" defer></script>
   <script src="history.js" defer></script>
 </head>
 <body>
@@ -22,8 +23,18 @@
       <p class="small">Giữ số câu của đề gốc: 1–11, 23–33.</p>
       <nav id="question-nav" aria-label="Chọn câu hỏi"></nav>
       <button id="retry" type="button">↺ Tìm câu cần luyện thêm</button>
+      <button class="primary" id="finish-history" type="button">🏆 Chấm điểm phần tự động</button>
+      <p id="finish-status" class="small" role="status"></p>
       <p class="small">✓ Đã đúng / đã tự đối chiếu<br>↻ Cần luyện thêm · ○ Chưa kiểm tra</p>
     </aside>
+    <div class="history-column">
+    <section id="history-results" class="panel history-results" hidden aria-labelledby="history-results-title">
+      <h2 id="history-results-title" tabindex="-1">Kết quả phần chấm tự động</h2>
+      <p id="history-score" class="total-score"></p><p id="history-score-detail"></p>
+      <p id="history-manual-status"></p>
+      <p class="small">Mỗi ý đúng tính 1 điểm. Điểm phần tự động = số ý đúng / tổng số ý × 10, làm tròn 1 chữ số thập phân. Câu 31–33 chấm tay, không tính vào điểm này.</p>
+      <details><summary>Xem kết quả từng câu</summary><div id="history-score-links"></div></details>
+    </section>
     <section class="panel lesson" aria-labelledby="question-title">
       <div class="lesson-heading"><div><span class="eyebrow" id="question-topic"></span><h2 id="question-title" tabindex="-1"></h2><p id="question-type"></p></div><img id="mascot" src="assets/mascot/meobeo-point.png" alt="Mèo Béo đồng hành" width="90" height="100"></div>
       <div class="instructions">① Đọc đề &nbsp; ② Thử trả lời &nbsp; ③ Kiểm tra và đọc giải thích. Con có thể mở gợi ý bất cứ lúc nào.</div>
@@ -38,8 +49,10 @@
       <details class="original"><summary>📄 Xem nguyên văn câu trong đề cương</summary><pre id="original-text"></pre></details>
       <p id="save-status" class="small" role="status"></p>
       <div class="navigation"><button id="previous" type="button">← Câu trước</button><button id="next" type="button">Câu tiếp →</button></div>
-      <div id="celebration" class="completion" hidden>🌻 Con đã hoàn thành cả 22 câu! Hãy kể cho người thân một điều thú vị con vừa học nhé.</div>
+      <button class="primary" id="finish-history-bottom" type="button">🏆 Xem điểm phần tự động</button>
+      <div id="celebration" class="completion" hidden>🌻 Con đã kiểm tra xong phần chấm tự động! Ba câu tự luận dành cho người lớn chấm tay.</div>
     </section>
+    </div>
   </div>
   <footer><p>Đáp án và gợi ý được biên soạn để luyện tập từ đề cương, không phải đáp án chính thức của giáo viên.</p><p>Câu 7–8 dùng cách phân vùng không giáp biển nêu ở câu 7 và bản <a href="https://olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-4.4502889829" target="_blank" rel="noopener noreferrer">Kết nối tri thức đối chiếu</a>. Giữ số liệu độ cao theo đề gốc.</p><a href="resource/original-outline/de_cuong_lich_su_dia_li_hk1.md">Mở toàn bộ đề cương</a><p>Chú Ba dành tặng Yến Nhi 💛</p></footer>
   <noscript>Con cần bật JavaScript để làm bài tương tác. <a href="resource/original-outline/de_cuong_lich_su_dia_li_hk1.md">Đọc đề cương tại đây.</a></noscript>

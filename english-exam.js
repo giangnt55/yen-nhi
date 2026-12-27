@@ -83,9 +83,14 @@ function updateOverview() {
   el('submit-exam').hidden = state().submitted;
   el('revise').hidden = !state().submitted;
   el('results').hidden = !state().submitted;
+  const remaining=exam().questions.filter(q=>q.type!=='open'&&!core.answered(q,state().answers[q.id]));
+  el('ready-to-score').hidden=state().submitted||remaining.length>0;
   if (state().submitted) {
+    const points=result.total?Math.round(result.correct/result.total*100)/10:0;
+    el('score-ten').textContent=`${points.toLocaleString('vi-VN',{minimumFractionDigits:1,maximumFractionDigits:1})}/10 điểm`;
     el('score-text').textContent = `${result.correct}/${result.total} câu có đáp án cố định đúng`;
-    el('writing-status').textContent = `Bài viết mở: ${result.reviewed}/${result.open} bài đã đối chiếu đủ các ý. Phần này cần người lớn xem giúp.`;
+    const manualAnswered=exam().questions.filter(q=>q.type==='open'&&core.answered(q,state().answers[q.id])).length;
+    el('writing-status').textContent = `Tự luận: ${result.open} bài chấm tay, đã viết ${manualAnswered}/${result.open}, đã đối chiếu ${result.reviewed}/${result.open}. Không cộng hoặc trừ vào điểm tự động.`;
     el('result-links').replaceChildren();
     exam().questions.forEach((q,index)=>{
       const button = node('button',`${q.id} · ${statusFor(q).label}`);
@@ -202,12 +207,13 @@ el('answer-form').onsubmit=event=>{
   state().checked[q.id]=true;persist();showFeedback();updateOverview();
 };
 el('submit-exam').onclick=()=>{
-  const missing=exam().questions.length-core.score(exam(),state()).answered;
+  const missing=exam().questions.filter(q=>q.type!=='open'&&!core.answered(q,state().answers[q.id])).length;
   if(!missing){submitExam();return;}
-  el('confirm-text').textContent=`Còn ${missing} câu chưa trả lời. Con có thể làm tiếp hoặc nộp bài hiện tại; câu có đáp án cố định bỏ trống sẽ tính 0 điểm.`;
+  el('confirm-text').textContent=`Còn ${missing} câu chấm tự động chưa trả lời. Con có thể làm tiếp hoặc nộp bài hiện tại; câu bỏ trống sẽ tính 0 điểm. Bài viết mở chấm tay riêng.`;
   el('submit-confirm').hidden=false;el('continue-exam').focus();
 };
-el('confirm-submit').onclick=submitExam;el('continue-exam').onclick=()=>{el('submit-confirm').hidden=true;const index=exam().questions.findIndex(q=>!core.answered(q,state().answers[q.id]));if(index>=0)navigate(index);};
+el('confirm-submit').onclick=submitExam;el('continue-exam').onclick=()=>{el('submit-confirm').hidden=true;const index=exam().questions.findIndex(q=>q.type!=='open'&&!core.answered(q,state().answers[q.id]));if(index>=0)navigate(index);};
+el('finish-english').onclick=()=>el('submit-exam').click();
 el('revise').onclick=()=>{
   state().submitted=false;
   exam().questions.forEach(q=>{state().checked[q.id]=false;});persist();render();
