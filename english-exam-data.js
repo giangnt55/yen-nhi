@@ -82,4 +82,37 @@
       ]
     }
   ];
+  // Keep question IDs and accepted legacy text answers; provide click-only choices.
+  const selections = {
+    'garden-1': {
+      B2: ['Chọn từ điền vào chỗ trống.', ['in', 'at', 'on', 'from']],
+      B3: ['Chọn từ tiếng Anh phù hợp.', ['Tuesday', 'Thursday', 'Wednesday', 'Saturday']],
+      B4: ['Chọn tên tháng bằng tiếng Anh.', ['May', 'March', 'April', 'June']],
+      B6: ['Chọn câu trả lời đúng theo địa điểm cho sẵn.', ['It is in the city.', 'I am from the village.', 'It is in the village.', 'It is on the village.']],
+      B7: ['Chọn dạng đúng của từ trong ngoặc.', ['have', 'has', 'haves', 'having']],
+      B9: ['Chọn từ tiếng Anh theo nghĩa cho sẵn.', ['basketball', 'badminton', 'football', 'volleyball']],
+      B10: ['Chọn câu trả lời đúng theo địa điểm và thời gian cho sẵn.', ['I am in London.', 'I was in London.', 'I were in London.', 'She was in London.']],
+      B11: ['Câu dưới có một lỗi. Chọn câu đã sửa đúng.', ['There are two playgrounds at my school.', 'There is two playgrounds at my school.', 'There am two playgrounds at my school.', 'There are two playground at my school.']]
+    },
+    'garden-2': {
+      B2: ['Chọn cách viết giờ bằng chữ tiếng Anh.', ['eight thirty', 'eight forty-five', 'eight fifteen', 'eight o’clock']],
+      B3: ['Chọn dạng đúng của từ trong ngoặc.', ['read', 'reading', 'reades', 'reads']],
+      B5: ['Chọn câu trả lời đúng theo hoạt động cho sẵn.', ['I can draw.', 'I am draw.', 'I can drawing.', 'I draw can.']],
+      B6: ['Chọn câu trả lời đúng theo số lượng cho sẵn.', ['There are one.', 'There is two.', 'There is one.', 'There are three.']],
+      B8: ['Chọn tên nghề bằng tiếng Anh.', ['painter', 'singer', 'English teacher', 'PE teacher']],
+      B9: ['Chọn tên tháng bằng tiếng Anh.', ['October', 'December', 'September', 'November']],
+      B10: ['Chọn câu trả lời ngắn phủ định đúng.', ['No, I were not.', 'No, I was not.', 'No, she was not.', 'Yes, I was.']],
+      B11: ['Câu dưới có một lỗi. Chọn câu đã sửa đúng.', ['She can plays the guitar.', 'She can playing the guitar.', 'She can play the guitar.', 'She can to play the guitar.']]
+    }
+  };
+  for (const exam of root.englishExams) {
+    for (const q of exam.questions) {
+      const selection = selections[exam.id]?.[q.id];
+      if (selection) {
+        q.interaction = 'select'; q.task = selection[0]; q.options = selection[1];
+        q.answer = q.options.indexOf(q.answers[0]);
+        if (q.answer < 0) throw new Error(`Missing choice answer for ${exam.id}/${q.id}`);
+      }
+    }
+  }
 })(typeof window === 'undefined' ? globalThis : window);

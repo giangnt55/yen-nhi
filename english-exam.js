@@ -3,6 +3,7 @@ const exams = window.englishExams;
 const core = window.EnglishExamCore;
 const el = id => document.getElementById(id);
 const storageKey = 'yen-nhi-english-exams-hk1-v1';
+const paperAnswer = '[Bài tự luận đã làm vào vở]';
 let saved = {};
 let loadWarning = '';
 try { saved = JSON.parse(localStorage.getItem(storageKey) || '{}') || {}; }
@@ -56,7 +57,7 @@ function spokenText(q) {
 }
 function updateAudioAvailability(){
   el('listen').disabled=!canSpeak||!spokenText(question());
-  if(canSpeak&&!spokenText(question()))el('audio-status').textContent='Con tự viết từ tiếng Anh; có thể nghe đáp án sau khi kiểm tra.';
+  if(canSpeak&&!spokenText(question()))el('audio-status').textContent='Câu này chưa có nội dung đọc mẫu.';
 }
 function statusFor(q) {
   const value = state().answers[q.id];
@@ -105,7 +106,7 @@ function showFeedback() {
   el('mascot').src=`assets/mascot/meobeo-${statusFor(q).code==='correct'?'excited':'point'}.png`;
   if (!hasFeedback(q)) return;
   if (q.type==='open') {
-    el('feedback').append(node('p',core.answered(q,value)?'Con đã viết bài. Cùng người lớn đối chiếu các ý bên dưới nhé.':'Con chưa viết bài này. Đây là gợi ý để con luyện tiếp.'));
+    el('feedback').append(node('p',core.answered(q,value)?'Con đã làm bài. Cùng người lớn đối chiếu bài trong vở hoặc bài đã lưu với các ý bên dưới nhé.':'Con có thể làm bài này vào vở rồi nhờ người lớn chấm tay. Đây là gợi ý để con luyện tiếp.'));
     el('open-review').hidden=false;
     el('model-answer').textContent=q.model;
     el('rubric').replaceChildren();
@@ -121,7 +122,7 @@ function showFeedback() {
   el('feedback').append(node('strong',right?'🌟 Đúng rồi, Yến Nhi!':!core.answered(q,value)?'🌱 Câu này con chưa làm.':q.type==='write'?'🌱 Câu của con chưa khớp đáp án mẫu.':'🌱 Cùng xem lại câu này nhé!'));
   const answer=node('p',q.type==='choice'?`Đáp án: ${String.fromCharCode(65+q.answer)}. ${q.options[q.answer]}`:`Đáp án mẫu: ${q.answers[0]}`);
   el('feedback').append(answer,node('p',q.explanation));
-  if (q.type==='write' && !right) el('feedback').append(node('p','Nếu con viết một cách khác vẫn đúng, hãy nhờ người lớn đối chiếu. Máy chỉ nhận các đáp án mẫu và những biến thể đã khai báo.','small'));
+  if (q.type==='write' && !q.interaction && !right) el('feedback').append(node('p','Nếu con viết một cách khác vẫn đúng, hãy nhờ người lớn đối chiếu. Máy chỉ nhận các đáp án mẫu và những biến thể đã khai báo.','small'));
 }
 function changeAnswer(value) {
   if(state().submitted)return;
@@ -182,6 +183,19 @@ function renderWordTiles(q,fields){
   }
   area.append(chosenLabel,chosen,preview,bankLabel,bank,actions,status);fields.append(area);draw();
 }
+function renderPaperWriting(q,fields){
+  const value=state().answers[q.id];
+  const hasLegacyText=!!value&&value!==paperAnswer;
+  const panel=node('div',undefined,'paper-writing');
+  panel.append(node('h3','✏️ Con làm bài này vào vở'),node('p','Không cần gõ trên máy. Con viết theo yêu cầu vào vở, rồi nhờ người lớn chấm tay. Phần này không tính vào điểm tự động.'));
+  if(hasLegacyText){
+    const details=node('details');details.append(node('summary','Xem bài đã lưu trước đây'));
+    const text=node('p',value,'saved-writing');text.lang='en';details.append(text);panel.append(details);
+  }
+  const label=node('label',undefined,'paper-done');const input=node('input');input.type='checkbox';input.id='paper-done';input.checked=!!value;input.disabled=state().submitted||hasLegacyText;
+  input.onchange=()=>changeAnswer(input.checked?paperAnswer:'');
+  label.append(input,node('span',hasLegacyText?'Đã có bài làm lưu trên máy':'Con đã làm bài vào vở'));panel.append(label);fields.append(panel);
+}
 function render() {
   stopSpeech();
   const q=question(), value=state().answers[q.id];
@@ -192,10 +206,10 @@ function render() {
   el('mode-description').textContent=state().submitted?'Bài đã nộp. Con xem giải thích hoặc bấm “Tiếp tục sửa bài” để luyện lại.':mode==='exam'?`Làm đề: tự làm rồi nộp bài để xem đáp án. Gợi ý và đọc mẫu chỉ mở sau khi nộp. Thời gian gợi ý: ${exam().minutes||'40–45'} phút.`:'Luyện tập: mở gợi ý, nghe mẫu và kiểm tra từng câu. Bài làm của mỗi đề được lưu riêng.';
   const choices=exam().questions.filter(item=>item.section==='A').length;
   const writings=exam().questions.length-choices;
-  el('paper-description').textContent=`${choices} câu trắc nghiệm + ${writings} bài viết. ${exam().kind==='unit'?'Câu cuối mỗi phần là bài vận dụng thêm.':'Câu 11–12 mỗi phần là bài vận dụng thêm.'}`;
-  el('question-meta').textContent=`${q.section==='A'?'PHẦN A · TRẮC NGHIỆM':'PHẦN B · VIẾT'} · UNIT ${q.unit}${q.extension?' · VẬN DỤNG THÊM':''}`;
+  el('paper-description').textContent=`${choices} câu phần A + ${writings} bài phần B. Chọn đáp án hoặc ghép thẻ; tự luận làm vào vở. ${exam().kind==='unit'?'Câu cuối mỗi phần là bài vận dụng thêm.':'Câu 11–12 mỗi phần là bài vận dụng thêm.'}`;
+  el('question-meta').textContent=`${q.section==='A'?'PHẦN A · TRẮC NGHIỆM':'PHẦN B · TỪ VỰNG VÀ MẪU CÂU'} · UNIT ${q.unit}${q.extension?' · VẬN DỤNG THÊM':''}`;
   el('question-title').textContent=`Câu ${q.id}`;
-  el('question-task').textContent=q.task || 'Chọn một đáp án đúng.';
+  el('question-task').textContent=(q.task || 'Chọn một đáp án đúng.')+(q.type==='open'?' Con làm vào vở nhé.':'');
   el('question-prompt').textContent=q.prompt;
   el('question-prompt').lang=q.promptLang||'en';
   el('reading-context').replaceChildren();contextFor(q,el('reading-context'));
@@ -204,21 +218,20 @@ function render() {
   el('check-answer').hidden=mode!=='practice'||state().submitted;
   el('check-answer').textContent=q.type==='open'?'Xem bài mẫu để đối chiếu':'Kiểm tra câu này';
   const fields=el('answer-fields');fields.replaceChildren();
-  if(q.type==='choice'){
+  if(q.type==='choice'||q.interaction==='select'){
     const fieldset=node('fieldset',undefined,'answer-options');fieldset.disabled=state().submitted;fieldset.append(node('legend','Con chọn đáp án:'));
+    const selected=core.selectionIndex(q,value);
+    if(q.interaction==='select'&&typeof value==='string'&&value.trim()&&selected<0){
+      fields.append(node('p',`Bài làm đã lưu: ${value}. Con có thể chọn đáp án bên dưới để sửa lại.`,'answer-note'));
+    }
     q.options.forEach((option,index)=>{
-      const label=node('label',undefined,'answer-option');const input=node('input');input.type='radio';input.name='answer';input.value=String(index);input.checked=value===index;input.onchange=()=>changeAnswer(index);
+      const label=node('label',undefined,'answer-option');const input=node('input');input.type='radio';input.name='answer';input.value=String(index);input.checked=selected===index;input.onchange=()=>changeAnswer(q.type==='choice'?index:option);
       const span=node('span',`${String.fromCharCode(65+index)}. ${option}`);span.lang=q.optionsLang||'en';label.append(input,span);fieldset.append(label);
     });fields.append(fieldset);
   }else if(q.interaction==='reorder'){
     renderWordTiles(q,fields);
   }else{
-    const label=node('label','Câu trả lời của con:','answer-label');const input=node(q.type==='open'?'textarea':'input');
-    if(q.type==='write') input.type='text';
-    input.className='written-answer';input.lang='en';input.maxLength=q.type==='open'?3000:300;input.value=value;input.disabled=state().submitted;
-    input.spellcheck=false;input.autocomplete='off';input.setAttribute('autocapitalize','off');input.oninput=()=>changeAnswer(input.value);
-    input.placeholder=q.type==='open'?'Con viết các câu tiếng Anh theo yêu cầu ở đây…':'Con viết bằng tiếng Anh…';label.append(input);fields.append(label);
-    fields.append(node('p',q.type==='open'?'Bài viết này được người lớn đối chiếu theo từng ý, không chấm tự động.':'Chấp nhận chữ hoa/thường, dấu câu và dạng viết tắt thông dụng. Con vẫn nhớ viết hoa, chấm câu đúng khi viết vào vở nhé.','answer-note'));
+    renderPaperWriting(q,fields);
   }
   el('previous').disabled=positions[exam().id]===0;el('next').disabled=positions[exam().id]===exam().questions.length-1;
   showFeedback();updateOverview();
@@ -235,7 +248,7 @@ for(const [kind,label] of [['mixed','Đề tổng hợp · Unit 1–10'],['unit'
   exams.filter(item=>(item.kind||'mixed')===kind).forEach(item=>{const option=node('option',`${item.title} (${item.questions.length} câu)`);option.value=item.id;group.append(option);});
   el('exam-select').append(group);
 }
-el('library-badge').textContent=`${exams.length} đề · ${exams.reduce((n,item)=>n+item.questions.length,0)} câu hỏi và bài viết`;
+el('library-badge').textContent=`${exams.length} đề · ${exams.reduce((n,item)=>n+item.questions.length,0)} bài luyện`;
 const coverage=window.englishExamCoverage;
 el('coverage-summary').textContent=`Đã có bài hỏi trực tiếp cho ${coverage.totals.vocabulary}/${coverage.totals.vocabulary} mục từ/cụm từ và ${coverage.totals.sentences}/${coverage.totals.sentences} câu thuộc ${coverage.totals.patterns} nhóm mẫu câu. Các biến thể he/she và câu trả lời được luyện riêng.`;
 coverage.units.forEach(unit=>{
@@ -247,7 +260,7 @@ el('exam-select').onchange=()=>{const index=exams.findIndex(item=>item.id===el('
 el('mode-exam').onclick=()=>{mode='exam';persist();render();};el('mode-practice').onclick=()=>{mode='practice';persist();render();};
 el('answer-form').onsubmit=event=>{
   event.preventDefault();if(mode!=='practice'||state().submitted)return;
-  const q=question();if(!core.answered(q,state().answers[q.id])){el('feedback').textContent=q.interaction==='reorder'?'Con hãy chọn đủ các thẻ để ghép câu rồi kiểm tra nhé.':'Con hãy thử trả lời trước khi kiểm tra nhé.';return;}
+  const q=question();if(!core.answered(q,state().answers[q.id])){el('feedback').textContent=q.interaction==='reorder'?'Con hãy chọn đủ các thẻ để ghép câu rồi kiểm tra nhé.':q.type==='open'?'Con làm bài vào vở rồi đánh dấu đã làm để xem bài mẫu nhé.':'Con hãy chọn một đáp án trước khi kiểm tra nhé.';return;}
   state().checked[q.id]=true;persist();showFeedback();updateOverview();
 };
 el('submit-exam').onclick=()=>{
@@ -280,11 +293,11 @@ el('stop').onclick=stopSpeech;window.addEventListener('pagehide',stopSpeech);
 function preparePrint(){
   const sheet=el('print-sheet');sheet.replaceChildren(node('h1',exam().title),node('p','Tiếng Anh lớp 4 · Học kì I · Global Success'),node('p','Họ và tên: ........................................ Lớp: ............'),node('p',`Thời gian gợi ý: ${exam().minutes||'40–45'} phút. ${el('paper-description').textContent}`));
   for(const section of ['A','B']){
-    sheet.append(node('h2',section==='A'?'A. Trắc nghiệm — chọn một đáp án đúng':'B. Viết — viết bằng tiếng Anh'));
+    sheet.append(node('h2',section==='A'?'A. Trắc nghiệm — chọn một đáp án đúng':'B. Từ vựng và mẫu câu — chọn đáp án, sắp xếp; tự luận làm vào vở'));
     exam().questions.filter(q=>q.section===section).forEach(q=>{
       const article=node('article');article.append(node('strong',`${q.id}. ${q.task||'Chọn một đáp án đúng.'}${q.extension?' (Vận dụng thêm)':''}`));
       contextFor(q,article);article.append(node('p',q.prompt));
-      if(q.type==='choice')q.options.forEach((text,i)=>article.append(node('p',`${String.fromCharCode(65+i)}. ${text}`)));
+      if(q.options)q.options.forEach((text,i)=>article.append(node('p',`${String.fromCharCode(65+i)}. ${text}`)));
       else article.append(node('p',Array(q.type==='open'?5:2).fill('........................................................................................').join('\n'),'print-lines'));
       sheet.append(article);
     });

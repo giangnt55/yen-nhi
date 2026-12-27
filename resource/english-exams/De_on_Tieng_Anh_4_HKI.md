@@ -4,9 +4,11 @@ Global Success · Unit 1–10. Đề luyện tập tự biên soạn, không ph�
 
 Nguồn chính: [Đề cương tiếng Anh HKI](../original-outline/De_cuong_Tieng_Anh_lop_4_HKI.md). Tham khảo phần HKI của [Trọng tâm kiến thức Global Success](../original-outline/Trong_tam_kien_thuc_Tieng_Anh_4_Global_Success.md).
 
-Bộ đề gồm 2 đề tổng hợp và 10 đề theo Unit. Đề tổng hợp có 12 câu trắc nghiệm + 12 bài viết, câu 11–12 mỗi phần là vận dụng thêm. Các đề theo Unit có số câu tương ứng với lượng từ vựng/mẫu câu của Unit; câu cuối mỗi phần là vận dụng thêm.
+Bộ đề gồm 2 đề tổng hợp và 10 đề theo Unit. Đề tổng hợp có 12 câu phần A + 12 bài từ vựng và mẫu câu phần B, câu 11–12 mỗi phần là vận dụng thêm. Các đề theo Unit có số câu tương ứng với lượng từ vựng/mẫu câu của Unit; câu cuối mỗi phần là vận dụng thêm.
 
 [Bảng đối chiếu toàn bộ từ vựng và mẫu câu](Doi_chieu_de_cuong_Tieng_Anh_4_HKI.md).
+
+Trên máy, con chọn đáp án hoặc bấm thẻ ghép câu, không cần gõ. Bài tự luận làm vào vở và chấm tay riêng.
 
 ## Đề 1 · Một ngày ở khu vườn
 
@@ -144,7 +146,7 @@ What can Ben NOT do?
 - D. Draw.
 
 
-### B. Viết
+### B. Từ vựng và mẫu câu
 
 **B1. Sắp xếp các từ thành câu hỏi.**
 
@@ -152,23 +154,35 @@ you / from / are / Where / ?
 
 ................................................................................
 
-**B2. Điền một từ vào chỗ trống.**
+**B2. Chọn từ điền vào chỗ trống.**
 
 I get up \_\_\_\_ six o’clock.
 
-................................................................................
+- A. in
+- B. at
+- C. on
+- D. from
 
-**B3. Viết từ tiếng Anh phù hợp.**
+
+**B3. Chọn từ tiếng Anh phù hợp.**
 
 What day is it today? — It’s \_\_\_\_. (thứ Tư)
 
-................................................................................
+- A. Tuesday
+- B. Thursday
+- C. Wednesday
+- D. Saturday
 
-**B4. Điền tên tháng bằng tiếng Anh.**
+
+**B4. Chọn tên tháng bằng tiếng Anh.**
 
 My birthday is in \_\_\_\_. (tháng Ba)
 
-................................................................................
+- A. May
+- B. March
+- C. April
+- D. June
+
 
 **B5. Sắp xếp các từ thành câu khẳng định.**
 
@@ -176,17 +190,25 @@ the piano / can / I / play / .
 
 ................................................................................
 
-**B6. Trả lời bằng một câu đầy đủ theo từ cho sẵn.**
+**B6. Chọn câu trả lời đúng theo địa điểm cho sẵn.**
 
 Where is your school? (in the village)
 
-................................................................................
+- A. It is in the city.
+- B. I am from the village.
+- C. It is in the village.
+- D. It is on the village.
 
-**B7. Điền dạng đúng của từ trong ngoặc.**
+
+**B7. Chọn dạng đúng của từ trong ngoặc.**
 
 She \_\_\_\_ Maths and PE today. (have)
 
-................................................................................
+- A. have
+- B. has
+- C. haves
+- D. having
+
 
 **B8. Sắp xếp các từ thành câu trả lời cho “Why do you like Art?”.**
 
@@ -194,23 +216,35 @@ a painter / I / Because / to be / want / .
 
 ................................................................................
 
-**B9. Điền từ tiếng Anh theo nghĩa cho sẵn.**
+**B9. Chọn từ tiếng Anh theo nghĩa cho sẵn.**
 
 We play \_\_\_\_ on Sports Day. (bóng chuyền)
 
-................................................................................
+- A. basketball
+- B. badminton
+- C. football
+- D. volleyball
 
-**B10. Trả lời bằng một câu đầy đủ theo từ cho sẵn.**
+
+**B10. Chọn câu trả lời đúng theo địa điểm và thời gian cho sẵn.**
 
 Where were you last summer? (in London)
 
-................................................................................
+- A. I am in London.
+- B. I was in London.
+- C. I were in London.
+- D. She was in London.
 
-**B11. Tìm một lỗi và viết lại cả câu cho đúng.** *(Vận dụng thêm)*
+
+**B11. Câu dưới có một lỗi. Chọn câu đã sửa đúng.** *(Vận dụng thêm)*
 
 There is two playgrounds at my school.
 
-................................................................................
+- A. There are two playgrounds at my school.
+- B. There is two playgrounds at my school.
+- C. There am two playgrounds at my school.
+- D. There are two playground at my school.
+
 
 **B12. Viết 4 câu giới thiệu bản thân. Dùng thông tin thật hoặc tưởng tượng.** *(Vận dụng thêm)*
 
@@ -354,7 +388,7 @@ Nam has breakfast at half past six. What time is that?
 - D. 7:30
 
 
-### B. Viết
+### B. Từ vựng và mẫu câu
 
 **B1. Sắp xếp các từ thành câu khẳng định.**
 
@@ -362,17 +396,25 @@ from / is / She / Thailand / .
 
 ................................................................................
 
-**B2. Viết giờ bằng chữ tiếng Anh, không dùng chữ số.**
+**B2. Chọn cách viết giờ bằng chữ tiếng Anh.**
 
 It’s \_\_\_\_. (8:15)
 
-................................................................................
+- A. eight thirty
+- B. eight forty-five
+- C. eight fifteen
+- D. eight o’clock
 
-**B3. Điền dạng đúng của từ trong ngoặc.**
+
+**B3. Chọn dạng đúng của từ trong ngoặc.**
 
 He \_\_\_\_ books on Saturdays. (read)
 
-................................................................................
+- A. read
+- B. reading
+- C. reades
+- D. reads
+
 
 **B4. Sắp xếp các từ thành câu khẳng định.**
 
@@ -380,17 +422,25 @@ some / want / I / juice / .
 
 ................................................................................
 
-**B5. Trả lời bằng một câu đầy đủ theo từ cho sẵn.**
+**B5. Chọn câu trả lời đúng theo hoạt động cho sẵn.**
 
 What can you do? (draw)
 
-................................................................................
+- A. I can draw.
+- B. I am draw.
+- C. I can drawing.
+- D. I draw can.
 
-**B6. Trả lời bằng một câu đầy đủ theo số cho sẵn.**
+
+**B6. Chọn câu trả lời đúng theo số lượng cho sẵn.**
 
 How many computer rooms are there at your school? (one)
 
-................................................................................
+- A. There are one.
+- B. There is two.
+- C. There is one.
+- D. There are three.
+
 
 **B7. Sắp xếp các từ thành câu khẳng định.**
 
@@ -398,29 +448,45 @@ English / on Mondays / I / have / .
 
 ................................................................................
 
-**B8. Điền tên nghề bằng tiếng Anh.**
+**B8. Chọn tên nghề bằng tiếng Anh.**
 
 I like Music because I want to be a \_\_\_\_. (ca sĩ)
 
-................................................................................
+- A. painter
+- B. singer
+- C. English teacher
+- D. PE teacher
 
-**B9. Điền tên tháng bằng tiếng Anh.**
+
+**B9. Chọn tên tháng bằng tiếng Anh.**
 
 Our Sports Day is in \_\_\_\_. (tháng Mười một)
 
-................................................................................
+- A. October
+- B. December
+- C. September
+- D. November
 
-**B10. Viết câu trả lời ngắn phủ định đầy đủ.**
+
+**B10. Chọn câu trả lời ngắn phủ định đúng.**
 
 Were you at the zoo last weekend? (No)
 
-................................................................................
+- A. No, I were not.
+- B. No, I was not.
+- C. No, she was not.
+- D. Yes, I was.
 
-**B11. Tìm một lỗi và viết lại cả câu cho đúng.** *(Vận dụng thêm)*
+
+**B11. Câu dưới có một lỗi. Chọn câu đã sửa đúng.** *(Vận dụng thêm)*
 
 She can plays the guitar.
 
-................................................................................
+- A. She can plays the guitar.
+- B. She can playing the guitar.
+- C. She can play the guitar.
+- D. She can to play the guitar.
+
 
 **B12. Viết 4 câu về trường và môn học của con. Có thể dùng thông tin tưởng tượng.** *(Vận dụng thêm)*
 
@@ -584,31 +650,47 @@ Where is Ben from?
 - D. France.
 
 
-### B. Viết
+### B. Từ vựng và mẫu câu
 
-**B1. Viết từ/cụm từ tiếng Anh theo đề cương.**
+**B1. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 nước Anh
 
-................................................................................
+- A. Viet Nam
+- B. Japan
+- C. America
+- D. Britain
 
-**B2. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B2. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 Nhật Bản
 
-................................................................................
+- A. France
+- B. Australia
+- C. Japan
+- D. China
 
-**B3. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B3. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 nước Úc
 
-................................................................................
+- A. Singapore
+- B. Australia
+- C. friend
+- D. class
 
-**B4. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B4. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 bạn
 
-................................................................................
+- A. friend
+- B. Country
+- C. Malaysia
+- D. Britain
+
 
 **B5. Sắp xếp các từ thành câu. Nghĩa: Mình đến từ Việt Nam.**
 
@@ -622,11 +704,15 @@ is / from / Britain / He / .
 
 ................................................................................
 
-**B7. Đánh vần tên bằng các chữ cái, ngăn cách bằng dấu gạch nối.**
+**B7. Chọn cách đánh vần đúng tên dưới đây.**
 
 Ben
 
-................................................................................
+- A. B-N-E.
+- B. B-E-N.
+- C. D-E-N.
+- D. B-E-M.
+
 
 **B8. Viết 3 câu tiếng Anh. Con có thể dùng thông tin tưởng tượng.** *(Vận dụng thêm)*
 
@@ -770,31 +856,47 @@ What time do I have breakfast?
 - D. At nine o’clock.
 
 
-### B. Viết
+### B. Từ vựng và mẫu câu
 
-**B1. Viết từ/cụm từ tiếng Anh theo đề cương.**
+**B1. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 15
 
-................................................................................
+- A. fifteen
+- B. have dinner
+- C. forty-five
+- D. do homework
 
-**B2. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B2. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 ăn tối
 
-................................................................................
+- A. get up
+- B. watch TV
+- C. have breakfast
+- D. have dinner
 
-**B3. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B3. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 thức dậy
 
-................................................................................
+- A. go to bed
+- B. o’clock
+- C. get up
+- D. go to school
 
-**B4. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B4. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 đi ngủ
 
-................................................................................
+- A. fifteen
+- B. go to bed
+- C. have lunch
+- D. thirty
+
 
 **B5. Sắp xếp các từ thành câu. Nghĩa: Bây giờ là bảy giờ ba mươi.**
 
@@ -986,37 +1088,57 @@ What do I do on Thursdays?
 - D. I go to the park.
 
 
-### B. Viết
+### B. Từ vựng và mẫu câu
 
-**B1. Viết từ/cụm từ tiếng Anh theo đề cương.**
+**B1. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 thứ Ba
 
-................................................................................
+- A. Thursday
+- B. Tuesday
+- C. listen to music
+- D. Friday
 
-**B2. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B2. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 đi công viên
 
-................................................................................
+- A. go to the park
+- B. go swimming
+- C. Saturday
+- D. play football
 
-**B3. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B3. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 thứ Sáu
 
-................................................................................
+- A. Sunday
+- B. read books
+- C. ride a bike
+- D. Friday
 
-**B4. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B4. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 chơi bóng đá
 
-................................................................................
+- A. Monday
+- B. do housework
+- C. play football
+- D. Tuesday
 
-**B5. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B5. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 đi xe đạp
 
-................................................................................
+- A. do homework
+- B. ride a bike
+- C. Wednesday
+- D. go to the park
+
 
 **B6. Sắp xếp các từ thành câu. Nghĩa: Hôm nay là thứ Hai.**
 
@@ -1284,49 +1406,77 @@ What do I want to drink?
 - D. Juice.
 
 
-### B. Viết
+### B. Từ vựng và mẫu câu
 
-**B1. Viết từ/cụm từ tiếng Anh theo đề cương.**
+**B1. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 tháng 2
 
-................................................................................
+- A. chips
+- B. May
+- C. February
+- D. water
 
-**B2. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B2. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 mứt
 
-................................................................................
+- A. June
+- B. jam
+- C. grapes
+- D. July
 
-**B3. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B3. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 tháng 5
 
-................................................................................
+- A. May
+- B. lemonade
+- C. August
+- D. sandwich
 
-**B4. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B4. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 nho
 
-................................................................................
+- A. September
+- B. pizza
+- C. October
+- D. grapes
 
-**B5. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B5. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 tháng 8
 
-................................................................................
+- A. banana
+- B. November
+- C. August
+- D. juice
 
-**B6. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B6. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 bánh pizza
 
-................................................................................
+- A. December
+- B. pizza
+- C. January
+- D. birthday
 
-**B7. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B7. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 tháng 11
 
-................................................................................
+- A. November
+- B. February
+- C. party
+- D. March
+
 
 **B8. Sắp xếp các từ thành câu. Nghĩa: Vào tháng Ba.**
 
@@ -1544,31 +1694,47 @@ What can Nam NOT do?
 - D. Fly a kite and ride a horse.
 
 
-### B. Viết
+### B. Từ vựng và mẫu câu
 
-**B1. Viết từ/cụm từ tiếng Anh theo đề cương.**
+**B1. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 chơi đàn ghi-ta
 
-................................................................................
+- A. fly a kite
+- B. swim
+- C. ride a bike
+- D. play the guitar
 
-**B2. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B2. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 nấu ăn
 
-................................................................................
+- A. sing
+- B. ride a horse
+- C. cook
+- D. dance
 
-**B3. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B3. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 thả diều
 
-................................................................................
+- A. play the piano
+- B. fly a kite
+- C. roller skate
+- D. play the guitar
 
-**B4. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B4. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 hát
 
-................................................................................
+- A. sing
+- B. skip
+- C. play badminton
+- D. cook
+
 
 **B5. Sắp xếp các từ thành câu. Nghĩa: Mình có thể nấu ăn.**
 
@@ -1742,25 +1908,37 @@ How many buildings are there at my school?
 - D. Four.
 
 
-### B. Viết
+### B. Từ vựng và mẫu câu
 
-**B1. Viết từ/cụm từ tiếng Anh theo đề cương.**
+**B1. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 thị trấn
 
-................................................................................
+- A. town
+- B. playground
+- C. classroom
+- D. city
 
-**B2. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B2. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 cây
 
-................................................................................
+- A. building
+- B. town
+- C. computer room
+- D. tree
 
-**B3. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B3. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 nông trại
 
-................................................................................
+- A. village
+- B. tree
+- C. farm
+- D. mountain
+
 
 **B4. Sắp xếp các từ thành câu. Nghĩa: Trường ở thành phố.**
 
@@ -1922,25 +2100,37 @@ Which subject do I NOT have today?
 - D. History and Geography.
 
 
-### B. Viết
+### B. Từ vựng và mẫu câu
 
-**B1. Viết từ/cụm từ tiếng Anh theo đề cương.**
+**B1. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 Tiếng Anh
 
-................................................................................
+- A. Vietnamese
+- B. English
+- C. Science
+- D. History and Geography
 
-**B2. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B2. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 Mĩ thuật
 
-................................................................................
+- A. Art
+- B. History and Geography
+- C. Maths
+- D. IT
 
-**B3. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B3. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 Âm nhạc
 
-................................................................................
+- A. IT
+- B. PE
+- C. timetable
+- D. Music
+
 
 **B4. Sắp xếp các từ thành câu. Nghĩa: Mình có môn Tiếng Anh và Toán.**
 
@@ -2088,19 +2278,27 @@ Why do I like PE?
 - D. Because I want to be a PE teacher.
 
 
-### B. Viết
+### B. Từ vựng và mẫu câu
 
-**B1. Viết từ/cụm từ tiếng Anh theo đề cương.**
+**B1. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 giáo viên Tiếng Anh
 
-................................................................................
+- A. Maths teacher
+- B. painter
+- C. English teacher
+- D. IT teacher
 
-**B2. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B2. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 họa sĩ
 
-................................................................................
+- A. singer
+- B. painter
+- C. favourite subject
+- D. PE teacher
+
 
 **B3. Sắp xếp các từ thành câu. Nghĩa: Đó là môn Tiếng Anh.**
 
@@ -2252,19 +2450,27 @@ When is our Sports Day?
 - D. In May.
 
 
-### B. Viết
+### B. Từ vựng và mẫu câu
 
-**B1. Viết từ/cụm từ tiếng Anh theo đề cương.**
+**B1. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 chơi bóng rổ
 
-................................................................................
+- A. playground
+- B. play volleyball
+- C. month
+- D. play basketball
 
-**B2. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B2. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 sân chơi
 
-................................................................................
+- A. Sports Day
+- B. play badminton
+- C. playground
+- D. play basketball
+
 
 **B3. Sắp xếp các từ thành câu. Nghĩa: Đúng vậy.**
 
@@ -2436,25 +2642,37 @@ Where was I last weekend?
 - D. In Tokyo.
 
 
-### B. Viết
+### B. Từ vựng và mẫu câu
 
-**B1. Viết từ/cụm từ tiếng Anh theo đề cương.**
+**B1. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 ở bãi biển
 
-................................................................................
+- A. on the beach
+- B. Bangkok
+- C. in the countryside
+- D. Sydney
 
-**B2. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B2. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 Sydney
 
-................................................................................
+- A. at the campsite
+- B. yesterday
+- C. London
+- D. Sydney
 
-**B3. Viết từ/cụm từ tiếng Anh theo đề cương.**
+
+**B3. Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.**
 
 Luân Đôn
 
-................................................................................
+- A. last weekend
+- B. last summer
+- C. London
+- D. at the zoo
+
 
 **B4. Sắp xếp các từ thành câu. Nghĩa: Có, mình đã ở đó.**
 

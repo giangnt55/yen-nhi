@@ -66,7 +66,7 @@ const papers=units.map(unit=>{
     }else if(index%3===1){
       a.push({...common,type:'choice',task:'Chọn từ/cụm từ tiếng Anh phù hợp.',prompt:item.vi,promptLang:'vi',hint:'Đọc nghĩa tiếng Việt rồi chọn đúng từ tiếng Anh đã học.',...choices(item.en,unit.vocabulary.map(v=>v.en),unit.id+index)});
     }else{
-      b.push({...common,type:'write',task:'Viết từ/cụm từ tiếng Anh theo đề cương.',prompt:item.vi,promptLang:'vi',answers:[item.en,...(vocabularyAliases[item.en]||[])],hint:`Từ/cụm từ bắt đầu bằng “${item.en[0]}” và có ${item.en.split(' ').length} từ (tính theo khoảng trắng).`});
+      b.push({...common,type:'write',interaction:'select',task:'Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.',prompt:item.vi,promptLang:'vi',answers:[item.en,...(vocabularyAliases[item.en]||[])],hint:`Từ/cụm từ bắt đầu bằng “${item.en[0]}” và có ${item.en.split(' ').length} từ (tính theo khoảng trắng).`,...choices(item.en,unit.vocabulary.map(v=>v.en),unit.id+index)});
     }
   }
   for(const [index,item] of unit.sentences.entries()){
@@ -74,7 +74,7 @@ const papers=units.map(unit=>{
     if(index%2===0){
       a.push({...common,type:'choice',task:'Chọn nghĩa đúng của câu tiếng Anh.',prompt:item.en,optionsLang:'vi',hint:'Chú ý người được nói đến (I/he/she/we), từ hỏi và thời gian trong câu.',...choices(item.vi,unit.sentences.map(s=>s.vi),unit.id+index)});
     }else if(item.en==='B-E-N.'){
-      b.push({...common,type:'write',task:'Đánh vần tên bằng các chữ cái, ngăn cách bằng dấu gạch nối.',prompt:'Ben',answers:['B-E-N.'],hint:'Tên này gồm ba chữ cái. Viết từng chữ theo thứ tự.'});
+      b.push({...common,type:'write',interaction:'select',task:'Chọn cách đánh vần đúng tên dưới đây.',prompt:'Ben',answers:['B-E-N.'],options:['B-N-E.', 'B-E-N.', 'D-E-N.', 'B-E-M.'],answer:1,hint:'Tên này gồm ba chữ cái. Đọc từng chữ theo thứ tự.'});
     }else{
       const words=item.en.replace(/[.?!]$/,'').split(' ');
       const shuffled=words.slice(1).concat(words[0]);

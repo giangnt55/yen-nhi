@@ -63,6 +63,13 @@
     }
     return { answers, checked, rubric, orders, submitted: saved?.submitted === true };
   }
+  function selectionIndex(q,value){
+    if(q.type==='choice')return answered(q,value)?value:-1;
+    if(typeof value!=='string'||!value.trim())return -1;
+    const exact=q.options.findIndex(option=>normalize(option)===normalize(value));
+    if(exact>=0)return exact;
+    return grade(q,value)?q.answer:-1;
+  }
   function score(exam,state) {
     const auto = exam.questions.filter(q=>q.type !== 'open');
     const open = exam.questions.filter(q=>q.type === 'open');
@@ -71,6 +78,6 @@
       reviewed: open.filter(q=>answered(q,state.answers[q.id]) && state.rubric[q.id]?.every(Boolean)).length,
       open: open.length };
   }
-  root.EnglishExamCore = { normalize, answered, grade, cleanState, score, composeOrder, restoreOrder };
+  root.EnglishExamCore = { normalize, answered, grade, cleanState, score, composeOrder, restoreOrder, selectionIndex };
   if (typeof module !== 'undefined') module.exports = root.EnglishExamCore;
 })(typeof window === 'undefined' ? globalThis : window);

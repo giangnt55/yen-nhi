@@ -335,13 +335,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "Britain = nước Anh.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "nước Anh",
         "promptLang": "vi",
         "answers": [
           "Britain"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “B” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "Viet Nam",
+          "Japan",
+          "America",
+          "Britain"
+        ],
+        "answer": 3,
         "id": "B1",
         "section": "B"
       },
@@ -354,13 +362,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "Japan = Nhật Bản.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "Nhật Bản",
         "promptLang": "vi",
         "answers": [
           "Japan"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “J” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "France",
+          "Australia",
+          "Japan",
+          "China"
+        ],
+        "answer": 2,
         "id": "B2",
         "section": "B"
       },
@@ -373,13 +389,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "Australia = nước Úc.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "nước Úc",
         "promptLang": "vi",
         "answers": [
           "Australia"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “A” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "Singapore",
+          "Australia",
+          "friend",
+          "class"
+        ],
+        "answer": 1,
         "id": "B3",
         "section": "B"
       },
@@ -392,13 +416,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "friend = bạn.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "bạn",
         "promptLang": "vi",
         "answers": [
           "friend"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “f” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "friend",
+          "Country",
+          "Malaysia",
+          "Britain"
+        ],
+        "answer": 0,
         "id": "B4",
         "section": "B"
       },
@@ -463,12 +495,20 @@ root.englishExams.push(...[
         "targetKind": "sentence",
         "explanation": "B-E-N. = Đánh vần tên Ben: B-E-N.",
         "type": "write",
-        "task": "Đánh vần tên bằng các chữ cái, ngăn cách bằng dấu gạch nối.",
+        "interaction": "select",
+        "task": "Chọn cách đánh vần đúng tên dưới đây.",
         "prompt": "Ben",
         "answers": [
           "B-E-N."
         ],
-        "hint": "Tên này gồm ba chữ cái. Viết từng chữ theo thứ tự.",
+        "options": [
+          "B-N-E.",
+          "B-E-N.",
+          "D-E-N.",
+          "B-E-M."
+        ],
+        "answer": 1,
+        "hint": "Tên này gồm ba chữ cái. Đọc từng chữ theo thứ tự.",
         "id": "B7",
         "section": "B"
       },
@@ -778,13 +818,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "fifteen = 15.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "15",
         "promptLang": "vi",
         "answers": [
           "fifteen"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “f” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "fifteen",
+          "have dinner",
+          "forty-five",
+          "do homework"
+        ],
+        "answer": 0,
         "id": "B1",
         "section": "B"
       },
@@ -797,13 +845,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "have dinner = ăn tối.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "ăn tối",
         "promptLang": "vi",
         "answers": [
           "have dinner"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “h” và có 2 từ (tính theo khoảng trắng).",
+        "options": [
+          "get up",
+          "watch TV",
+          "have breakfast",
+          "have dinner"
+        ],
+        "answer": 3,
         "id": "B2",
         "section": "B"
       },
@@ -816,13 +872,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "get up = thức dậy.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "thức dậy",
         "promptLang": "vi",
         "answers": [
           "get up"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “g” và có 2 từ (tính theo khoảng trắng).",
+        "options": [
+          "go to bed",
+          "o’clock",
+          "get up",
+          "go to school"
+        ],
+        "answer": 2,
         "id": "B3",
         "section": "B"
       },
@@ -835,13 +899,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "go to bed = đi ngủ.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "đi ngủ",
         "promptLang": "vi",
         "answers": [
           "go to bed"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “g” và có 3 từ (tính theo khoảng trắng).",
+        "options": [
+          "fifteen",
+          "go to bed",
+          "have lunch",
+          "thirty"
+        ],
+        "answer": 1,
         "id": "B4",
         "section": "B"
       },
@@ -1303,13 +1375,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "Tuesday = thứ Ba.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "thứ Ba",
         "promptLang": "vi",
         "answers": [
           "Tuesday"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “T” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "Thursday",
+          "Tuesday",
+          "listen to music",
+          "Friday"
+        ],
+        "answer": 1,
         "id": "B1",
         "section": "B"
       },
@@ -1322,13 +1402,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "go to the park = đi công viên.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "đi công viên",
         "promptLang": "vi",
         "answers": [
           "go to the park"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “g” và có 4 từ (tính theo khoảng trắng).",
+        "options": [
+          "go to the park",
+          "go swimming",
+          "Saturday",
+          "play football"
+        ],
+        "answer": 0,
         "id": "B2",
         "section": "B"
       },
@@ -1341,13 +1429,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "Friday = thứ Sáu.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "thứ Sáu",
         "promptLang": "vi",
         "answers": [
           "Friday"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “F” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "Sunday",
+          "read books",
+          "ride a bike",
+          "Friday"
+        ],
+        "answer": 3,
         "id": "B3",
         "section": "B"
       },
@@ -1360,13 +1456,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "play football = chơi bóng đá.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "chơi bóng đá",
         "promptLang": "vi",
         "answers": [
           "play football"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “p” và có 2 từ (tính theo khoảng trắng).",
+        "options": [
+          "Monday",
+          "do housework",
+          "play football",
+          "Tuesday"
+        ],
+        "answer": 2,
         "id": "B4",
         "section": "B"
       },
@@ -1379,13 +1483,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "ride a bike = đi xe đạp.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "đi xe đạp",
         "promptLang": "vi",
         "answers": [
           "ride a bike"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “r” và có 3 từ (tính theo khoảng trắng).",
+        "options": [
+          "do homework",
+          "ride a bike",
+          "Wednesday",
+          "go to the park"
+        ],
+        "answer": 1,
         "id": "B5",
         "section": "B"
       },
@@ -2028,13 +2140,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "February = tháng 2.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "tháng 2",
         "promptLang": "vi",
         "answers": [
           "February"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “F” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "chips",
+          "May",
+          "February",
+          "water"
+        ],
+        "answer": 2,
         "id": "B1",
         "section": "B"
       },
@@ -2047,13 +2167,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "jam = mứt.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "mứt",
         "promptLang": "vi",
         "answers": [
           "jam"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “j” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "June",
+          "jam",
+          "grapes",
+          "July"
+        ],
+        "answer": 1,
         "id": "B2",
         "section": "B"
       },
@@ -2066,13 +2194,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "May = tháng 5.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "tháng 5",
         "promptLang": "vi",
         "answers": [
           "May"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “M” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "May",
+          "lemonade",
+          "August",
+          "sandwich"
+        ],
+        "answer": 0,
         "id": "B3",
         "section": "B"
       },
@@ -2085,13 +2221,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "grapes = nho.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "nho",
         "promptLang": "vi",
         "answers": [
           "grapes"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “g” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "September",
+          "pizza",
+          "October",
+          "grapes"
+        ],
+        "answer": 3,
         "id": "B4",
         "section": "B"
       },
@@ -2104,13 +2248,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "August = tháng 8.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "tháng 8",
         "promptLang": "vi",
         "answers": [
           "August"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “A” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "banana",
+          "November",
+          "August",
+          "juice"
+        ],
+        "answer": 2,
         "id": "B5",
         "section": "B"
       },
@@ -2123,13 +2275,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "pizza = bánh pizza.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "bánh pizza",
         "promptLang": "vi",
         "answers": [
           "pizza"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “p” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "December",
+          "pizza",
+          "January",
+          "birthday"
+        ],
+        "answer": 1,
         "id": "B6",
         "section": "B"
       },
@@ -2142,13 +2302,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "November = tháng 11.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "tháng 11",
         "promptLang": "vi",
         "answers": [
           "November"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “N” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "November",
+          "February",
+          "party",
+          "March"
+        ],
+        "answer": 0,
         "id": "B7",
         "section": "B"
       },
@@ -2680,13 +2848,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "play the guitar = chơi đàn ghi-ta.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "chơi đàn ghi-ta",
         "promptLang": "vi",
         "answers": [
           "play the guitar"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “p” và có 3 từ (tính theo khoảng trắng).",
+        "options": [
+          "fly a kite",
+          "swim",
+          "ride a bike",
+          "play the guitar"
+        ],
+        "answer": 3,
         "id": "B1",
         "section": "B"
       },
@@ -2699,13 +2875,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "cook = nấu ăn.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "nấu ăn",
         "promptLang": "vi",
         "answers": [
           "cook"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “c” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "sing",
+          "ride a horse",
+          "cook",
+          "dance"
+        ],
+        "answer": 2,
         "id": "B2",
         "section": "B"
       },
@@ -2718,13 +2902,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "fly a kite = thả diều.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "thả diều",
         "promptLang": "vi",
         "answers": [
           "fly a kite"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “f” và có 3 từ (tính theo khoảng trắng).",
+        "options": [
+          "play the piano",
+          "fly a kite",
+          "roller skate",
+          "play the guitar"
+        ],
+        "answer": 1,
         "id": "B3",
         "section": "B"
       },
@@ -2737,13 +2929,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "sing = hát.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "hát",
         "promptLang": "vi",
         "answers": [
           "sing"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “s” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "sing",
+          "skip",
+          "play badminton",
+          "cook"
+        ],
+        "answer": 0,
         "id": "B4",
         "section": "B"
       },
@@ -3180,13 +3380,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "town = thị trấn.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "thị trấn",
         "promptLang": "vi",
         "answers": [
           "town"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “t” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "town",
+          "playground",
+          "classroom",
+          "city"
+        ],
+        "answer": 0,
         "id": "B1",
         "section": "B"
       },
@@ -3199,13 +3407,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "tree = cây.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "cây",
         "promptLang": "vi",
         "answers": [
           "tree"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “t” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "building",
+          "town",
+          "computer room",
+          "tree"
+        ],
+        "answer": 3,
         "id": "B2",
         "section": "B"
       },
@@ -3218,13 +3434,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "farm = nông trại.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "nông trại",
         "promptLang": "vi",
         "answers": [
           "farm"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “f” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "village",
+          "tree",
+          "farm",
+          "mountain"
+        ],
+        "answer": 2,
         "id": "B3",
         "section": "B"
       },
@@ -3616,13 +3840,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "English = Tiếng Anh.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "Tiếng Anh",
         "promptLang": "vi",
         "answers": [
           "English"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “E” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "Vietnamese",
+          "English",
+          "Science",
+          "History and Geography"
+        ],
+        "answer": 1,
         "id": "B1",
         "section": "B"
       },
@@ -3635,13 +3867,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "Art = Mĩ thuật.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "Mĩ thuật",
         "promptLang": "vi",
         "answers": [
           "Art"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “A” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "Art",
+          "History and Geography",
+          "Maths",
+          "IT"
+        ],
+        "answer": 0,
         "id": "B2",
         "section": "B"
       },
@@ -3654,13 +3894,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "Music = Âm nhạc.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "Âm nhạc",
         "promptLang": "vi",
         "answers": [
           "Music"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “M” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "IT",
+          "PE",
+          "timetable",
+          "Music"
+        ],
+        "answer": 3,
         "id": "B3",
         "section": "B"
       },
@@ -4040,13 +4288,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "English teacher = giáo viên Tiếng Anh.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "giáo viên Tiếng Anh",
         "promptLang": "vi",
         "answers": [
           "English teacher"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “E” và có 2 từ (tính theo khoảng trắng).",
+        "options": [
+          "Maths teacher",
+          "painter",
+          "English teacher",
+          "IT teacher"
+        ],
+        "answer": 2,
         "id": "B1",
         "section": "B"
       },
@@ -4059,13 +4315,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "painter = họa sĩ.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "họa sĩ",
         "promptLang": "vi",
         "answers": [
           "painter"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “p” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "singer",
+          "painter",
+          "favourite subject",
+          "PE teacher"
+        ],
+        "answer": 1,
         "id": "B2",
         "section": "B"
       },
@@ -4430,13 +4694,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "play basketball = chơi bóng rổ.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "chơi bóng rổ",
         "promptLang": "vi",
         "answers": [
           "play basketball"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “p” và có 2 từ (tính theo khoảng trắng).",
+        "options": [
+          "playground",
+          "play volleyball",
+          "month",
+          "play basketball"
+        ],
+        "answer": 3,
         "id": "B1",
         "section": "B"
       },
@@ -4449,13 +4721,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "playground = sân chơi.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "sân chơi",
         "promptLang": "vi",
         "answers": [
           "playground"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “p” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "Sports Day",
+          "play badminton",
+          "playground",
+          "play basketball"
+        ],
+        "answer": 2,
         "id": "B2",
         "section": "B"
       },
@@ -4869,7 +5149,8 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "on the beach = ở bãi biển.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "ở bãi biển",
         "promptLang": "vi",
         "answers": [
@@ -4877,6 +5158,13 @@ root.englishExams.push(...[
           "at the beach"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “o” và có 3 từ (tính theo khoảng trắng).",
+        "options": [
+          "on the beach",
+          "Bangkok",
+          "in the countryside",
+          "Sydney"
+        ],
+        "answer": 0,
         "id": "B1",
         "section": "B"
       },
@@ -4889,13 +5177,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "Sydney = Sydney.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "Sydney",
         "promptLang": "vi",
         "answers": [
           "Sydney"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “S” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "at the campsite",
+          "yesterday",
+          "London",
+          "Sydney"
+        ],
+        "answer": 3,
         "id": "B2",
         "section": "B"
       },
@@ -4908,13 +5204,21 @@ root.englishExams.push(...[
         "targetKind": "vocabulary",
         "explanation": "London = Luân Đôn.",
         "type": "write",
-        "task": "Viết từ/cụm từ tiếng Anh theo đề cương.",
+        "interaction": "select",
+        "task": "Chọn từ/cụm từ tiếng Anh đúng với nghĩa cho sẵn.",
         "prompt": "Luân Đôn",
         "promptLang": "vi",
         "answers": [
           "London"
         ],
         "hint": "Từ/cụm từ bắt đầu bằng “L” và có 1 từ (tính theo khoảng trắng).",
+        "options": [
+          "last weekend",
+          "last summer",
+          "London",
+          "at the zoo"
+        ],
+        "answer": 2,
         "id": "B3",
         "section": "B"
       },
