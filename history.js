@@ -77,11 +77,11 @@ function updateNavigation() {
     const entry = work[q.id];
     const status = isDone(q) ? 'done' : entry.checked ? 'retry' : 'new';
     const symbol = status === 'done' ? '✓' : status === 'retry' ? '↻' : '○';
-    const button = make('button', `${q.id} ${symbol}`);
+    const button = make('button', `${q.displayId || q.id} ${symbol}`);
     button.type = 'button';
     button.dataset.state = status;
     button.setAttribute('aria-current', String(index === currentQuestion));
-    button.setAttribute('aria-label', `Câu ${q.id}: ${status === 'done' ? 'đã hoàn thành' : status === 'retry' ? 'cần luyện thêm' : 'chưa kiểm tra'}`);
+    button.setAttribute('aria-label', `Câu ${q.displayId || q.id}: ${status === 'done' ? 'đã hoàn thành' : status === 'retry' ? 'cần luyện thêm' : 'chưa kiểm tra'}`);
     button.onclick = () => goTo(index);
     byId('question-nav').append(button);
   });
@@ -96,7 +96,8 @@ function updateFinalScore(result) {
   byId('history-manual-status').textContent=`Tự luận: ${result.manual} câu chấm tay, đã viết ${result.manualAnswered}/${result.manual} câu. Không cộng hoặc trừ vào điểm tự động.`;
   byId('history-score-links').replaceChildren();
   result.rows.forEach(row=>{
-    const button=make('button',`Câu ${row.id}: ${row.correct}/${row.total} ý đúng`);button.type='button';
+    const label=historyQuestions.find(q=>q.id===row.id)?.displayId || row.id;
+    const button=make('button',`Câu ${label}: ${row.correct}/${row.total} ý đúng`);button.type='button';
     button.onclick=()=>goTo(historyQuestions.findIndex(q=>q.id===row.id));byId('history-score-links').append(button);
   });
 }
@@ -109,7 +110,8 @@ function finishHistory(){
   stopReading();
   if(result.missing.length){
     goTo(historyQuestions.findIndex(q=>q.id===result.missing[0]));
-    byId('finish-status').textContent=`Còn ${result.missing.length} câu chấm tự động chưa trả lời đủ. Con làm tiếp từ câu ${result.missing[0]} nhé. Tự luận có thể để chấm tay.`;
+    const label=historyQuestions.find(q=>q.id===result.missing[0])?.displayId || result.missing[0];
+    byId('finish-status').textContent=`Còn ${result.missing.length} câu chấm tự động chưa trả lời đủ. Con làm tiếp từ câu ${label} nhé. Tự luận có thể để chấm tay.`;
     return;
   }
   historyQuestions.filter(q=>q.type!=='essay').forEach(q=>{work[q.id].checked=true;});
@@ -164,12 +166,12 @@ function render() {
   stopReading();
   const q = historyQuestions[currentQuestion], entry = work[q.id];
   byId('question-topic').textContent = q.group;
-  byId('question-title').textContent = `Câu ${q.id}`;
+  byId('question-title').textContent = `Câu ${q.displayId || q.id}`;
   byId('question-type').textContent = names[q.type];
   byId('prompt').textContent = q.prompt;
   byId('hint').open = false;
   byId('hint-text').textContent = q.hint;
-  byId('original-text').textContent = `Câu ${q.id}: ${q.raw}`;
+  byId('original-text').textContent = `Câu ${q.displayId || q.id}: ${q.raw}`;
   byId('original-text').parentElement.open = false;
   byId('check').textContent = q.type === 'essay' ? 'Xem gợi ý để tự đối chiếu →' : 'Kiểm tra bài làm →';
   const fields = byId('answer-fields'); fields.replaceChildren();
