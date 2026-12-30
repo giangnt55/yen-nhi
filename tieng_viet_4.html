@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tiếng Việt lớp 4 · Góc đọc cùng Mèo Béo</title>
+<link rel="stylesheet" href="english.css"><link rel="stylesheet" href="learning-garden.css"><link rel="stylesheet" href="vietnamese.css">
+<script src="vietnamese-data.js" defer></script><script src="vietnamese.js" defer></script></head>
+<body><main>
+<header class="reading-header"><a class="back" href="index.html">← Về khu vườn</a><h1>Góc đọc cùng Mèo Béo</h1><img src="assets/mascot/meobeo-default.png" width="56" height="60" alt="Mèo Béo cùng con đọc sách"></header>
+<div class="reading-toolbar"><label for="set-select">Chọn bài</label><select id="set-select"></select><button id="expand-reading" aria-expanded="false" type="button">Mở rộng bài đọc</button><button id="reset" type="button">↺ Làm lại bài này</button></div>
+<div id="reset-confirm" hidden><span>Xóa đáp án của bài đang chọn? Các bài khác vẫn được giữ.</span><button id="confirm-reset" type="button">Xóa và làm lại</button><button id="cancel-reset" type="button">Giữ bài</button></div>
+<p class="reading-tip">Đọc và trả lời cạnh nhau. Mỗi khung cuộn riêng; con có thể mở rộng bài đọc bất cứ lúc nào.</p>
+<div class="reading-workspace">
+<section class="panel passage-panel" aria-labelledby="passage-title"><div class="pane-heading"><h2 id="passage-title"></h2><div class="reading-tools"><button id="read-passage" type="button">🔊 Nghe bài</button><button id="stop-reading" type="button">Dừng</button><button id="larger-text" type="button" aria-pressed="false">Chữ lớn</button></div></div><div id="passage" class="pane-scroll" tabindex="0" aria-label="Nội dung bài đọc"></div></section>
+<section class="panel question-panel" aria-labelledby="question-title"><div class="pane-heading"><div class="question-pager"><button id="previous" type="button" aria-label="Câu trước">←</button><label class="sr-only" for="question-select">Chọn câu hỏi</label><select id="question-select"></select><button id="next" type="button" aria-label="Câu tiếp">→</button></div><p id="progress-text"></p></div>
+<div id="question-scroll" class="pane-scroll" tabindex="0" aria-label="Câu hỏi và đáp án"><h2 id="question-title" tabindex="-1"></h2><p id="question-prompt"></p><form id="answer-form"><div id="answer-fields"></div><button id="check" type="submit">Kiểm tra câu này</button></form><div id="feedback" role="status"></div><details id="source-notes" hidden><summary>Lưu ý về đáp án trong đề cương</summary><p id="notes-text"></p></details><button id="finish" type="button">🏆 Xem điểm bài này</button><div id="score" role="status"></div></div></section>
+</div><p id="save-status" role="status"></p><p class="source-link"><a href="resource/original-outline/de_cuong_tieng_viet_lop_4_hk1.md">Đề cương và đáp án tham khảo</a> · Bài viết và câu có nhiều cách hiểu chấm tay riêng.</p>
+<noscript>Hãy bật JavaScript để đọc và làm bài tương tác, hoặc mở đề cương ở liên kết trên.</noscript>
+</main></body></html>
