@@ -820,8 +820,8 @@ window.vietnameseSets=[
         "raw": "Tìm các danh từ chung và danh từ riêng trong đoạn văn sau:\n\n> Quê em ở Nghệ An, bên dòng sông Lam hiền hòa. Mỗi dịp hè, em lại cùng bố mẹ về thăm ông bà.",
         "type": "manual",
         "options": [],
-        "model": "- Câu 3: Trường Tiểu học Bùi Thị Xuân.",
-        "explanation": "Đối chiếu phần tương ứng với số câu trong hướng dẫn."
+        "model": "Danh từ chung: quê, dòng sông, dịp hè, bố mẹ, ông bà.\nDanh từ riêng: Nghệ An, Lam (trong tên sông Lam).\nCó thể tách dòng/sông, dịp/hè, bố/mẹ, ông/bà. “Em” là đại từ xưng hô trong đoạn này.",
+        "explanation": "Gợi ý riêng cho câu này, đối chiếu theo đề cương."
       },
       {
         "id": "B3",
@@ -830,8 +830,8 @@ window.vietnameseSets=[
         "raw": "Viết lại tên trường em đang học.\n\n*Ghi chú: Bản gốc bỏ số câu 3 ở trắc nghiệm và câu 2 ở tự luận.*",
         "type": "manual",
         "options": [],
-        "model": "- Câu 3: Trường Tiểu học Bùi Thị Xuân.",
-        "explanation": "Đối chiếu phần tương ứng với số câu trong hướng dẫn."
+        "model": "Trường Tiểu học Bùi Thị Xuân.",
+        "explanation": "Gợi ý riêng cho câu này, đối chiếu theo đề cương."
       }
     ]
   },
@@ -925,8 +925,8 @@ window.vietnameseSets=[
         "raw": "Em hãy gạch chân các động từ trong đoạn văn sau:\n\n> Sáng nào em cũng dậy sớm. Em đánh răng, rửa mặt rồi ăn sáng. Sau đó, em đeo cặp đến trường.",
         "type": "manual",
         "options": [],
-        "model": "- Câu 2: a) đang; b) sẽ; c) đã (theo ngữ cảnh bài tập).\n- Câu 3 (đoạn mẫu, động từ được in đậm thay cho gạch chân): Cuối tuần, em giúp mẹ dọn dẹp nhà cửa. Em quét nhà và lau bàn ghế. Sau đó, em cất đồ chơi vào hộp. Mẹ khen em chăm chỉ.",
-        "explanation": "Đối chiếu phần tương ứng với số câu trong hướng dẫn."
+        "model": "Các động từ: dậy, đánh (răng), rửa (mặt), ăn (sáng), đeo, đến.\nCon gạch chân những từ đó trong đoạn văn.",
+        "explanation": "Gợi ý riêng cho câu này, đối chiếu theo đề cương."
       },
       {
         "id": "B2",
@@ -935,8 +935,8 @@ window.vietnameseSets=[
         "raw": "Điền từ đã, đang hoặc sẽ vào chỗ trống cho phù hợp:\n\n- a) Mẹ … nấu cơm trong bếp, mùi thơm bay khắp nhà.\n- b) Năm sau, em … lên lớp Năm.\n- c) Cây hoa hồng em trồng tuần trước … nở hoa.",
         "type": "manual",
         "options": [],
-        "model": "- Câu 2: a) đang; b) sẽ; c) đã (theo ngữ cảnh bài tập).\n- Câu 3 (đoạn mẫu, động từ được in đậm thay cho gạch chân): Cuối tuần, em giúp mẹ dọn dẹp nhà cửa. Em quét nhà và lau bàn ghế. Sau đó, em cất đồ chơi vào hộp. Mẹ khen em chăm chỉ.",
-        "explanation": "Đối chiếu phần tương ứng với số câu trong hướng dẫn."
+        "model": "a) đang\nb) sẽ\nc) đã (theo ngữ cảnh bài tập).",
+        "explanation": "Gợi ý riêng cho câu này, đối chiếu theo đề cương."
       },
       {
         "id": "B3",
@@ -945,8 +945,8 @@ window.vietnameseSets=[
         "raw": "Viết 3–4 câu kể về một việc em đã làm để giúp đỡ bố mẹ. Gạch dưới các động từ có trong đoạn văn.",
         "type": "manual",
         "options": [],
-        "model": "- Câu 2: a) đang; b) sẽ; c) đã (theo ngữ cảnh bài tập).\n- Câu 3 (đoạn mẫu, động từ được in đậm thay cho gạch chân): Cuối tuần, em giúp mẹ dọn dẹp nhà cửa. Em quét nhà và lau bàn ghế. Sau đó, em cất đồ chơi vào hộp. Mẹ khen em chăm chỉ.",
-        "explanation": "Đối chiếu phần tương ứng với số câu trong hướng dẫn."
+        "model": "Ví dụ: Cuối tuần, em giúp mẹ dọn dẹp nhà cửa. Em quét nhà và lau bàn ghế. Sau đó, em cất đồ chơi vào hộp. Mẹ khen em chăm chỉ.\nCác động từ để gạch dưới: giúp, dọn dẹp, quét, lau, cất, khen.",
+        "explanation": "Gợi ý riêng cho câu này, đối chiếu theo đề cương."
       }
     ]
   },
@@ -1055,8 +1055,8 @@ window.vietnameseSets=[
         "raw": "Tìm các tính từ trong đoạn văn sau:\n\n> Chú mèo nhà em có bộ lông trắng muốt, đôi mắt tròn xoe và cái đuôi dài mềm mại. Chú rất hiền và nhanh nhẹn.",
         "type": "manual",
         "options": [],
-        "model": "- Câu 2: a) đỏ thắm, tím biếc; b) cao, gầy; c) hiền lành, vui vẻ.\n- Câu 3: Chú mèo nhà em có bộ lông trắng muốt. Chú rất hiền lành và nhanh nhẹn.",
-        "explanation": "Đối chiếu phần tương ứng với số câu trong hướng dẫn."
+        "model": "Các tính từ: trắng muốt, tròn xoe, dài, mềm mại, hiền, nhanh nhẹn.\n“Rất” là từ chỉ mức độ, không phải tính từ.",
+        "explanation": "Gợi ý riêng cho câu này, đối chiếu theo đề cương."
       },
       {
         "id": "B2",
@@ -1065,8 +1065,8 @@ window.vietnameseSets=[
         "raw": "Tìm 2 tính từ cho mỗi nhóm sau:\n\n- a) Chỉ màu sắc.\n- b) Chỉ hình dáng.\n- c) Chỉ tính tình.",
         "type": "manual",
         "options": [],
-        "model": "- Câu 2: a) đỏ thắm, tím biếc; b) cao, gầy; c) hiền lành, vui vẻ.\n- Câu 3: Chú mèo nhà em có bộ lông trắng muốt. Chú rất hiền lành và nhanh nhẹn.",
-        "explanation": "Đối chiếu phần tương ứng với số câu trong hướng dẫn."
+        "model": "Ví dụ:\na) Màu sắc: đỏ thắm, tím biếc.\nb) Hình dáng: cao, gầy.\nc) Tính tình: hiền lành, vui vẻ.",
+        "explanation": "Gợi ý riêng cho câu này, đối chiếu theo đề cương."
       },
       {
         "id": "B3",
@@ -1075,8 +1075,8 @@ window.vietnameseSets=[
         "raw": "Đặt 2 câu có sử dụng tính từ để miêu tả con vật mà em yêu thích.",
         "type": "manual",
         "options": [],
-        "model": "- Câu 2: a) đỏ thắm, tím biếc; b) cao, gầy; c) hiền lành, vui vẻ.\n- Câu 3: Chú mèo nhà em có bộ lông trắng muốt. Chú rất hiền lành và nhanh nhẹn.",
-        "explanation": "Đối chiếu phần tương ứng với số câu trong hướng dẫn."
+        "model": "Ví dụ: Chú mèo nhà em có bộ lông trắng muốt. Chú rất hiền lành và nhanh nhẹn.\nTính từ: trắng muốt, hiền lành, nhanh nhẹn.",
+        "explanation": "Gợi ý riêng cho câu này, đối chiếu theo đề cương."
       }
     ]
   },
@@ -1245,8 +1245,8 @@ window.vietnameseSets=[
         "raw": "Xếp các từ sau vào ba nhóm: danh từ, động từ, tính từ:\n\n> bút chì, viết, đỏ thắm, cánh diều, bay, cao vút, ca hát, vui vẻ, bác nông dân.",
         "type": "manual",
         "options": [],
-        "model": "\n| Danh từ / cụm danh từ | Động từ | Tính từ |\n|---|---|---|\n| bút chì, cánh diều, bác nông dân | viết, bay, ca hát | đỏ thắm, cao vút, vui vẻ |",
-        "explanation": "Đối chiếu phần tương ứng với số câu trong hướng dẫn."
+        "model": "Danh từ / cụm danh từ: bút chì, cánh diều, bác nông dân.\nĐộng từ: viết, bay, ca hát.\nTính từ: đỏ thắm, cao vút, vui vẻ.",
+        "explanation": "Gợi ý riêng cho câu này, đối chiếu theo đề cương."
       },
       {
         "id": "B2",
@@ -1255,8 +1255,8 @@ window.vietnameseSets=[
         "raw": "Tìm các danh từ, động từ, tính từ trong đoạn văn sau:\n\n> Những bông hoa cúc vàng tươi nở rộ trong vườn. Đàn ong chăm chỉ hút mật.",
         "type": "manual",
         "options": [],
-        "model": "\n| Danh từ / cụm danh từ | Động từ | Tính từ |\n|---|---|---|\n| bút chì, cánh diều, bác nông dân | viết, bay, ca hát | đỏ thắm, cao vút, vui vẻ |",
-        "explanation": "Đối chiếu phần tương ứng với số câu trong hướng dẫn."
+        "model": "Danh từ / cụm danh từ: bông hoa cúc, vườn, đàn ong, mật.\nĐộng từ / cụm động từ: nở rộ, hút.\nTính từ: vàng tươi, chăm chỉ.",
+        "explanation": "Gợi ý riêng cho câu này, đối chiếu theo đề cương."
       }
     ]
   },
@@ -1365,8 +1365,8 @@ window.vietnameseSets=[
         "raw": "Tìm các sự vật được nhân hóa và những từ ngữ dùng để nhân hóa trong đoạn văn sau:\n\n> Sáng sớm, chị gà mái dẫn đàn con đi kiếm mồi. Anh gà trống đứng trên đống rơm, vươn cổ gọi mọi người thức dậy.",
         "type": "manual",
         "options": [],
-        "model": "  - Gà mái: “chị”, “dẫn đàn con đi kiếm mồi” (gợi hình ảnh người mẹ).\n  - Gà trống: “anh”, “gọi mọi người thức dậy”.\n- Câu 2:\n  - a) Ông mặt trời thức dậy sau rặng tre.\n  - b) Chị gió dịu dàng vuốt ve những tán lá trong vườn.",
-        "explanation": "Đối chiếu phần tương ứng với số câu trong hướng dẫn."
+        "model": "Gà mái: gọi là “chị”, “dẫn đàn con đi kiếm mồi” gợi hình ảnh người mẹ.\nGà trống: gọi là “anh”, “gọi mọi người thức dậy”.",
+        "explanation": "Gợi ý riêng cho câu này, đối chiếu theo đề cương."
       },
       {
         "id": "B2",
@@ -1375,8 +1375,8 @@ window.vietnameseSets=[
         "raw": "Viết lại mỗi câu sau, có sử dụng biện pháp nhân hóa:\n\n- a) Mặt trời mọc.\n- b) Cơn gió thổi qua vườn.\n\n---",
         "type": "manual",
         "options": [],
-        "model": "  - Gà mái: “chị”, “dẫn đàn con đi kiếm mồi” (gợi hình ảnh người mẹ).\n  - Gà trống: “anh”, “gọi mọi người thức dậy”.\n- Câu 2:\n  - a) Ông mặt trời thức dậy sau rặng tre.\n  - b) Chị gió dịu dàng vuốt ve những tán lá trong vườn.",
-        "explanation": "Đối chiếu phần tương ứng với số câu trong hướng dẫn."
+        "model": "Ví dụ:\na) Ông mặt trời thức dậy sau rặng tre.\nb) Chị gió dịu dàng vuốt ve những tán lá trong vườn.",
+        "explanation": "Gợi ý riêng cho câu này, đối chiếu theo đề cương."
       }
     ]
   }

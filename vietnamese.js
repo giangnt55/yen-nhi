@@ -15,7 +15,7 @@ let feedbackAudio=true,speechVersion=0;
 try{feedbackAudio=localStorage.getItem(audioKey)!=='false';}catch{}
 $('feedback-audio').checked=feedbackAudio;$('feedback-audio').disabled=!canSpeak;
 if(!canSpeak)$('audio-status').textContent='Thiết bị chưa hỗ trợ đọc tiếng. Con vẫn xem kết quả bằng chữ.';
-function stop(){speechVersion++;window.speechSynthesis?.cancel();}
+function stop(){speechVersion++;window.speechSynthesis?.cancel();if(canSpeak)$('audio-status').textContent='';}
 function speak(text){
  stop();if(!canSpeak)return;
  const version=speechVersion,u=new SpeechSynthesisUtterance(text);u.lang='vi-VN';u.rate=.85;
@@ -36,7 +36,7 @@ function feedback(){const q=question();$('feedback').textContent='';if(q.type===
  if(writingAnswerVisible)$('feedback').textContent=`Gợi ý để người lớn đối chiếu (không bắt buộc viết giống mẫu):\n${q.model}`;
  return;
  }if(!state().checked[q.id])return;if(q.type==='review')$('feedback').textContent=`Đáp án tham khảo: ${q.model}\n${q.explanation}`;else $('feedback').textContent=`${correct(q)?'🌟 Đúng rồi!':'🌱 Con xem lại nhé.'}\n${q.explanation}`;}
-function changed(value){state().answers[question().id]=value;state().checked[question().id]=false;state().submitted=false;save();overview();feedback();score();}
+function changed(value){stop();state().answers[question().id]=value;state().checked[question().id]=false;state().submitted=false;save();overview();feedback();score();}
 function renderQuestion(){writingAnswerVisible=false;$('check').removeAttribute('aria-expanded');$('check').removeAttribute('aria-controls');const q=question();$('question-title').textContent=`Câu ${q.id}`;$('question-prompt').textContent=q.prompt;$('answer-fields').replaceChildren();$('source-notes').hidden=!(current.notes&&q.type==='review');$('notes-text').textContent=current.notes||'';$('source-notes').open=false;
  if(q.type==='manual'){const p=node('p','Con làm vào vở, rồi nhờ người lớn chấm tay. Không cần gõ bàn phím.');const label=node('label');label.className='answer-option';const input=node('input');input.type='checkbox';input.checked=ready(q);input.onchange=()=>changed(input.checked);label.append(input,node('span','Con đã làm bài vào vở'));$('answer-fields').append(p,label);}
  else{const labels=q.type==='boolean'?q.labels:['Con chọn đáp án:'];labels.forEach((text,i)=>{const group=node('fieldset');group.append(node('legend',text));q.options.forEach((option,a)=>{const label=node('label');label.className='answer-option';const input=node('input');input.type='radio';input.name=`answer-${i}`;input.value=a;input.checked=(q.type==='boolean'?state().answers[q.id][i]:state().answers[q.id])===a;input.onchange=()=>{if(q.type==='boolean'){const values=state().answers[q.id].slice();values[i]=a;changed(values);}else changed(a);};label.append(input,node('span',q.type==='boolean'?option:`${String.fromCharCode(65+a)}. ${option}`));group.append(label);});$('answer-fields').append(group);});}
